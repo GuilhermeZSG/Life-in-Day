@@ -1,0 +1,6 @@
+# Lixo do Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo

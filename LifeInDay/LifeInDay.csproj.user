@@ -10,5 +10,20 @@
     <Compile Update="Telas\TelaVisaoGeral.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Update="Telas\UcCategoriasPadrao.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Telas\UcHabitosPadrao.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Telas\UcHistorico.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Telas\UcUsuarios.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Telas\UcVisaoGeral.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
   </ItemGroup>
 </Project>
