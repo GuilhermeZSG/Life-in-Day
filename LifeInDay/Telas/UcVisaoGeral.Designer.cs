@@ -23,501 +23,551 @@ namespace TelasDesigner
         /// </summary>
         private void InitializeComponent()
         {
-            this.tlpRankings = new System.Windows.Forms.TableLayoutPanel();
-            this.pnlCartaoHabitos = new System.Windows.Forms.Panel();
-            this.tlpHabitos = new System.Windows.Forms.TableLayoutPanel();
-            this.lblItemHabitos0 = new System.Windows.Forms.Label();
-            this.lblQtdHabitos0 = new System.Windows.Forms.Label();
-            this.lblItemHabitos1 = new System.Windows.Forms.Label();
-            this.lblQtdHabitos1 = new System.Windows.Forms.Label();
-            this.lblItemHabitos2 = new System.Windows.Forms.Label();
-            this.lblQtdHabitos2 = new System.Windows.Forms.Label();
-            this.lblTituloHabitos = new System.Windows.Forms.Label();
-            this.pnlCartaoModulos = new System.Windows.Forms.Panel();
-            this.tlpModulos = new System.Windows.Forms.TableLayoutPanel();
-            this.lblItemModulos0 = new System.Windows.Forms.Label();
-            this.lblQtdModulos0 = new System.Windows.Forms.Label();
-            this.lblItemModulos1 = new System.Windows.Forms.Label();
-            this.lblQtdModulos1 = new System.Windows.Forms.Label();
-            this.lblItemModulos2 = new System.Windows.Forms.Label();
-            this.lblQtdModulos2 = new System.Windows.Forms.Label();
-            this.lblTituloModulos = new System.Windows.Forms.Label();
-            this.lblNota = new System.Windows.Forms.Label();
-            this.tlpNumeros = new System.Windows.Forms.TableLayoutPanel();
-            this.pnlCartaoAtivos = new System.Windows.Forms.Panel();
-            this.lblTituloAtivos = new System.Windows.Forms.Label();
-            this.lblValorAtivos = new System.Windows.Forms.Label();
-            this.pnlCartaoNovos = new System.Windows.Forms.Panel();
-            this.lblTituloNovos = new System.Windows.Forms.Label();
-            this.lblValorNovos = new System.Windows.Forms.Label();
-            this.pnlCartaoTotal = new System.Windows.Forms.Panel();
-            this.lblTituloTotal = new System.Windows.Forms.Label();
-            this.lblValorTotal = new System.Windows.Forms.Label();
-            this.pnlCartaoSuspensas = new System.Windows.Forms.Panel();
-            this.lblTituloSuspensas = new System.Windows.Forms.Label();
-            this.lblValorSuspensas = new System.Windows.Forms.Label();
-            this.lblErro = new System.Windows.Forms.Label();
-            this.pnlCabecalho = new System.Windows.Forms.Panel();
-            this.lblTitulo = new System.Windows.Forms.Label();
-            this.lblSubtitulo = new System.Windows.Forms.Label();
-            this.cboPeriodo = new System.Windows.Forms.ComboBox();
-            this.SuspendLayout();
-            this.tlpRankings.SuspendLayout();
-            this.pnlCartaoHabitos.SuspendLayout();
-            this.tlpHabitos.SuspendLayout();
-            this.pnlCartaoModulos.SuspendLayout();
-            this.tlpModulos.SuspendLayout();
-            this.tlpNumeros.SuspendLayout();
-            this.pnlCartaoAtivos.SuspendLayout();
-            this.pnlCartaoNovos.SuspendLayout();
-            this.pnlCartaoTotal.SuspendLayout();
-            this.pnlCartaoSuspensas.SuspendLayout();
-            this.pnlCabecalho.SuspendLayout();
-            // 
-            // UcVisaoGeral
-            // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.Color.FromArgb(246, 247, 249);
-            this.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.Padding = new System.Windows.Forms.Padding(32, 28, 32, 16);
-            this.Size = new System.Drawing.Size(1000, 700);
-            this.Name = "UcVisaoGeral";
-            this.Controls.Add(this.tlpRankings);
-            this.Controls.Add(this.lblNota);
-            this.Controls.Add(this.tlpNumeros);
-            this.Controls.Add(this.lblErro);
-            this.Controls.Add(this.pnlCabecalho);
+            tlpRankings = new TableLayoutPanel();
+            pnlCartaoHabitos = new Panel();
+            tlpHabitos = new TableLayoutPanel();
+            lblItemHabitos0 = new Label();
+            lblQtdHabitos0 = new Label();
+            lblItemHabitos1 = new Label();
+            lblQtdHabitos1 = new Label();
+            lblItemHabitos2 = new Label();
+            lblQtdHabitos2 = new Label();
+            lblTituloHabitos = new Label();
+            pnlCartaoModulos = new Panel();
+            tlpModulos = new TableLayoutPanel();
+            lblItemModulos0 = new Label();
+            lblQtdModulos0 = new Label();
+            lblItemModulos1 = new Label();
+            lblQtdModulos1 = new Label();
+            lblItemModulos2 = new Label();
+            lblQtdModulos2 = new Label();
+            lblTituloModulos = new Label();
+            lblNota = new Label();
+            tlpNumeros = new TableLayoutPanel();
+            pnlCartaoAtivos = new Panel();
+            lblTituloAtivos = new Label();
+            lblValorAtivos = new Label();
+            pnlCartaoNovos = new Panel();
+            lblTituloNovos = new Label();
+            lblValorNovos = new Label();
+            pnlCartaoTotal = new Panel();
+            lblTituloTotal = new Label();
+            lblValorTotal = new Label();
+            pnlCartaoSuspensas = new Panel();
+            lblTituloSuspensas = new Label();
+            lblValorSuspensas = new Label();
+            lblErro = new Label();
+            pnlCabecalho = new Panel();
+            lblTitulo = new Label();
+            lblSubtitulo = new Label();
+            cboPeriodo = new ComboBox();
+            tlpRankings.SuspendLayout();
+            pnlCartaoHabitos.SuspendLayout();
+            tlpHabitos.SuspendLayout();
+            pnlCartaoModulos.SuspendLayout();
+            tlpModulos.SuspendLayout();
+            tlpNumeros.SuspendLayout();
+            pnlCartaoAtivos.SuspendLayout();
+            pnlCartaoNovos.SuspendLayout();
+            pnlCartaoTotal.SuspendLayout();
+            pnlCartaoSuspensas.SuspendLayout();
+            pnlCabecalho.SuspendLayout();
+            SuspendLayout();
             // 
             // tlpRankings
             // 
-            this.tlpRankings.ColumnCount = 2;
-            this.tlpRankings.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tlpRankings.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tlpRankings.RowCount = 1;
-            this.tlpRankings.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpRankings.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpRankings.TabIndex = 0;
-            this.tlpRankings.Name = "tlpRankings";
-            this.tlpRankings.Controls.Add(this.pnlCartaoHabitos, 0, 0);
-            this.tlpRankings.Controls.Add(this.pnlCartaoModulos, 1, 0);
+            tlpRankings.ColumnCount = 2;
+            tlpRankings.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+            tlpRankings.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+            tlpRankings.Controls.Add(pnlCartaoHabitos, 0, 0);
+            tlpRankings.Controls.Add(pnlCartaoModulos, 1, 0);
+            tlpRankings.Dock = DockStyle.Fill;
+            tlpRankings.Location = new Point(32, 304);
+            tlpRankings.Name = "tlpRankings";
+            tlpRankings.RowCount = 1;
+            tlpRankings.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+            tlpRankings.Size = new Size(936, 348);
+            tlpRankings.TabIndex = 0;
             // 
             // pnlCartaoHabitos
             // 
-            this.pnlCartaoHabitos.BackColor = System.Drawing.Color.White;
-            this.pnlCartaoHabitos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlCartaoHabitos.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlCartaoHabitos.Margin = new System.Windows.Forms.Padding(0, 0, 16, 0);
-            this.pnlCartaoHabitos.Padding = new System.Windows.Forms.Padding(16, 16, 16, 16);
-            this.pnlCartaoHabitos.TabIndex = 0;
-            this.pnlCartaoHabitos.Name = "pnlCartaoHabitos";
-            this.pnlCartaoHabitos.Controls.Add(this.tlpHabitos);
-            this.pnlCartaoHabitos.Controls.Add(this.lblTituloHabitos);
+            pnlCartaoHabitos.BackColor = Color.White;
+            pnlCartaoHabitos.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoHabitos.Controls.Add(tlpHabitos);
+            pnlCartaoHabitos.Controls.Add(lblTituloHabitos);
+            pnlCartaoHabitos.Dock = DockStyle.Fill;
+            pnlCartaoHabitos.Location = new Point(0, 0);
+            pnlCartaoHabitos.Margin = new Padding(0, 0, 16, 0);
+            pnlCartaoHabitos.Name = "pnlCartaoHabitos";
+            pnlCartaoHabitos.Padding = new Padding(16);
+            pnlCartaoHabitos.Size = new Size(452, 348);
+            pnlCartaoHabitos.TabIndex = 0;
             // 
             // tlpHabitos
             // 
-            this.tlpHabitos.ColumnCount = 2;
-            this.tlpHabitos.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 70F));
-            this.tlpHabitos.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30F));
-            this.tlpHabitos.RowCount = 3;
-            this.tlpHabitos.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpHabitos.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpHabitos.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpHabitos.AutoSize = true;
-            this.tlpHabitos.Dock = System.Windows.Forms.DockStyle.Top;
-            this.tlpHabitos.TabIndex = 0;
-            this.tlpHabitos.Name = "tlpHabitos";
-            this.tlpHabitos.Controls.Add(this.lblItemHabitos0, 0, 0);
-            this.tlpHabitos.Controls.Add(this.lblQtdHabitos0, 1, 0);
-            this.tlpHabitos.Controls.Add(this.lblItemHabitos1, 0, 1);
-            this.tlpHabitos.Controls.Add(this.lblQtdHabitos1, 1, 1);
-            this.tlpHabitos.Controls.Add(this.lblItemHabitos2, 0, 2);
-            this.tlpHabitos.Controls.Add(this.lblQtdHabitos2, 1, 2);
+            tlpHabitos.AutoSize = true;
+            tlpHabitos.ColumnCount = 2;
+            tlpHabitos.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 70F));
+            tlpHabitos.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 30F));
+            tlpHabitos.Controls.Add(lblItemHabitos0, 0, 0);
+            tlpHabitos.Controls.Add(lblQtdHabitos0, 1, 0);
+            tlpHabitos.Controls.Add(lblItemHabitos1, 0, 1);
+            tlpHabitos.Controls.Add(lblQtdHabitos1, 1, 1);
+            tlpHabitos.Controls.Add(lblItemHabitos2, 0, 2);
+            tlpHabitos.Controls.Add(lblQtdHabitos2, 1, 2);
+            tlpHabitos.Dock = DockStyle.Top;
+            tlpHabitos.Location = new Point(16, 52);
+            tlpHabitos.Name = "tlpHabitos";
+            tlpHabitos.RowCount = 3;
+            tlpHabitos.RowStyles.Add(new RowStyle());
+            tlpHabitos.RowStyles.Add(new RowStyle());
+            tlpHabitos.RowStyles.Add(new RowStyle());
+            tlpHabitos.Size = new Size(418, 87);
+            tlpHabitos.TabIndex = 0;
             // 
             // lblItemHabitos0
             // 
-            this.lblItemHabitos0.AutoSize = true;
-            this.lblItemHabitos0.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblItemHabitos0.Text = "Exemplo 1";
-            this.lblItemHabitos0.TabIndex = 0;
-            this.lblItemHabitos0.Name = "lblItemHabitos0";
+            lblItemHabitos0.AutoSize = true;
+            lblItemHabitos0.Location = new Point(0, 0);
+            lblItemHabitos0.Margin = new Padding(0, 0, 0, 10);
+            lblItemHabitos0.Name = "lblItemHabitos0";
+            lblItemHabitos0.Size = new Size(72, 19);
+            lblItemHabitos0.TabIndex = 0;
+            lblItemHabitos0.Text = "Exemplo 1";
             // 
             // lblQtdHabitos0
             // 
-            this.lblQtdHabitos0.AutoSize = true;
-            this.lblQtdHabitos0.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblQtdHabitos0.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblQtdHabitos0.Text = "12 usuários";
-            this.lblQtdHabitos0.TabIndex = 1;
-            this.lblQtdHabitos0.Name = "lblQtdHabitos0";
+            lblQtdHabitos0.AutoSize = true;
+            lblQtdHabitos0.ForeColor = Color.FromArgb(91, 102, 117);
+            lblQtdHabitos0.Location = new Point(292, 0);
+            lblQtdHabitos0.Margin = new Padding(0, 0, 0, 10);
+            lblQtdHabitos0.Name = "lblQtdHabitos0";
+            lblQtdHabitos0.Size = new Size(80, 19);
+            lblQtdHabitos0.TabIndex = 1;
+            lblQtdHabitos0.Text = "12 usuários";
             // 
             // lblItemHabitos1
             // 
-            this.lblItemHabitos1.AutoSize = true;
-            this.lblItemHabitos1.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblItemHabitos1.Text = "Exemplo 2";
-            this.lblItemHabitos1.TabIndex = 2;
-            this.lblItemHabitos1.Name = "lblItemHabitos1";
+            lblItemHabitos1.AutoSize = true;
+            lblItemHabitos1.Location = new Point(0, 29);
+            lblItemHabitos1.Margin = new Padding(0, 0, 0, 10);
+            lblItemHabitos1.Name = "lblItemHabitos1";
+            lblItemHabitos1.Size = new Size(72, 19);
+            lblItemHabitos1.TabIndex = 2;
+            lblItemHabitos1.Text = "Exemplo 2";
             // 
             // lblQtdHabitos1
             // 
-            this.lblQtdHabitos1.AutoSize = true;
-            this.lblQtdHabitos1.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblQtdHabitos1.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblQtdHabitos1.Text = "8 usuários";
-            this.lblQtdHabitos1.TabIndex = 3;
-            this.lblQtdHabitos1.Name = "lblQtdHabitos1";
+            lblQtdHabitos1.AutoSize = true;
+            lblQtdHabitos1.ForeColor = Color.FromArgb(91, 102, 117);
+            lblQtdHabitos1.Location = new Point(292, 29);
+            lblQtdHabitos1.Margin = new Padding(0, 0, 0, 10);
+            lblQtdHabitos1.Name = "lblQtdHabitos1";
+            lblQtdHabitos1.Size = new Size(72, 19);
+            lblQtdHabitos1.TabIndex = 3;
+            lblQtdHabitos1.Text = "8 usuários";
             // 
             // lblItemHabitos2
             // 
-            this.lblItemHabitos2.AutoSize = true;
-            this.lblItemHabitos2.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblItemHabitos2.Text = "Exemplo 3";
-            this.lblItemHabitos2.TabIndex = 4;
-            this.lblItemHabitos2.Name = "lblItemHabitos2";
+            lblItemHabitos2.AutoSize = true;
+            lblItemHabitos2.Location = new Point(0, 58);
+            lblItemHabitos2.Margin = new Padding(0, 0, 0, 10);
+            lblItemHabitos2.Name = "lblItemHabitos2";
+            lblItemHabitos2.Size = new Size(72, 19);
+            lblItemHabitos2.TabIndex = 4;
+            lblItemHabitos2.Text = "Exemplo 3";
             // 
             // lblQtdHabitos2
             // 
-            this.lblQtdHabitos2.AutoSize = true;
-            this.lblQtdHabitos2.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblQtdHabitos2.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblQtdHabitos2.Text = "5 usuários";
-            this.lblQtdHabitos2.TabIndex = 5;
-            this.lblQtdHabitos2.Name = "lblQtdHabitos2";
+            lblQtdHabitos2.AutoSize = true;
+            lblQtdHabitos2.ForeColor = Color.FromArgb(91, 102, 117);
+            lblQtdHabitos2.Location = new Point(292, 58);
+            lblQtdHabitos2.Margin = new Padding(0, 0, 0, 10);
+            lblQtdHabitos2.Name = "lblQtdHabitos2";
+            lblQtdHabitos2.Size = new Size(72, 19);
+            lblQtdHabitos2.TabIndex = 5;
+            lblQtdHabitos2.Text = "5 usuários";
             // 
             // lblTituloHabitos
             // 
-            this.lblTituloHabitos.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblTituloHabitos.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblTituloHabitos.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.lblTituloHabitos.Size = new System.Drawing.Size(0, 36);
-            this.lblTituloHabitos.Text = "Hábitos mais usados";
-            this.lblTituloHabitos.TabIndex = 1;
-            this.lblTituloHabitos.Name = "lblTituloHabitos";
+            lblTituloHabitos.Dock = DockStyle.Top;
+            lblTituloHabitos.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblTituloHabitos.ForeColor = Color.FromArgb(27, 36, 48);
+            lblTituloHabitos.Location = new Point(16, 16);
+            lblTituloHabitos.Name = "lblTituloHabitos";
+            lblTituloHabitos.Size = new Size(418, 36);
+            lblTituloHabitos.TabIndex = 1;
+            lblTituloHabitos.Text = "Hábitos mais usados";
             // 
             // pnlCartaoModulos
             // 
-            this.pnlCartaoModulos.BackColor = System.Drawing.Color.White;
-            this.pnlCartaoModulos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlCartaoModulos.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlCartaoModulos.Margin = new System.Windows.Forms.Padding(0, 0, 0, 0);
-            this.pnlCartaoModulos.Padding = new System.Windows.Forms.Padding(16, 16, 16, 16);
-            this.pnlCartaoModulos.TabIndex = 1;
-            this.pnlCartaoModulos.Name = "pnlCartaoModulos";
-            this.pnlCartaoModulos.Controls.Add(this.tlpModulos);
-            this.pnlCartaoModulos.Controls.Add(this.lblTituloModulos);
+            pnlCartaoModulos.BackColor = Color.White;
+            pnlCartaoModulos.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoModulos.Controls.Add(tlpModulos);
+            pnlCartaoModulos.Controls.Add(lblTituloModulos);
+            pnlCartaoModulos.Dock = DockStyle.Fill;
+            pnlCartaoModulos.Location = new Point(468, 0);
+            pnlCartaoModulos.Margin = new Padding(0);
+            pnlCartaoModulos.Name = "pnlCartaoModulos";
+            pnlCartaoModulos.Padding = new Padding(16);
+            pnlCartaoModulos.Size = new Size(468, 348);
+            pnlCartaoModulos.TabIndex = 1;
             // 
             // tlpModulos
             // 
-            this.tlpModulos.ColumnCount = 2;
-            this.tlpModulos.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 70F));
-            this.tlpModulos.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30F));
-            this.tlpModulos.RowCount = 3;
-            this.tlpModulos.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpModulos.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpModulos.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpModulos.AutoSize = true;
-            this.tlpModulos.Dock = System.Windows.Forms.DockStyle.Top;
-            this.tlpModulos.TabIndex = 0;
-            this.tlpModulos.Name = "tlpModulos";
-            this.tlpModulos.Controls.Add(this.lblItemModulos0, 0, 0);
-            this.tlpModulos.Controls.Add(this.lblQtdModulos0, 1, 0);
-            this.tlpModulos.Controls.Add(this.lblItemModulos1, 0, 1);
-            this.tlpModulos.Controls.Add(this.lblQtdModulos1, 1, 1);
-            this.tlpModulos.Controls.Add(this.lblItemModulos2, 0, 2);
-            this.tlpModulos.Controls.Add(this.lblQtdModulos2, 1, 2);
+            tlpModulos.AutoSize = true;
+            tlpModulos.ColumnCount = 2;
+            tlpModulos.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 70F));
+            tlpModulos.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 30F));
+            tlpModulos.Controls.Add(lblItemModulos0, 0, 0);
+            tlpModulos.Controls.Add(lblQtdModulos0, 1, 0);
+            tlpModulos.Controls.Add(lblItemModulos1, 0, 1);
+            tlpModulos.Controls.Add(lblQtdModulos1, 1, 1);
+            tlpModulos.Controls.Add(lblItemModulos2, 0, 2);
+            tlpModulos.Controls.Add(lblQtdModulos2, 1, 2);
+            tlpModulos.Dock = DockStyle.Top;
+            tlpModulos.Location = new Point(16, 52);
+            tlpModulos.Name = "tlpModulos";
+            tlpModulos.RowCount = 3;
+            tlpModulos.RowStyles.Add(new RowStyle());
+            tlpModulos.RowStyles.Add(new RowStyle());
+            tlpModulos.RowStyles.Add(new RowStyle());
+            tlpModulos.Size = new Size(434, 87);
+            tlpModulos.TabIndex = 0;
             // 
             // lblItemModulos0
             // 
-            this.lblItemModulos0.AutoSize = true;
-            this.lblItemModulos0.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblItemModulos0.Text = "Exemplo 1";
-            this.lblItemModulos0.TabIndex = 0;
-            this.lblItemModulos0.Name = "lblItemModulos0";
+            lblItemModulos0.AutoSize = true;
+            lblItemModulos0.Location = new Point(0, 0);
+            lblItemModulos0.Margin = new Padding(0, 0, 0, 10);
+            lblItemModulos0.Name = "lblItemModulos0";
+            lblItemModulos0.Size = new Size(72, 19);
+            lblItemModulos0.TabIndex = 0;
+            lblItemModulos0.Text = "Exemplo 1";
             // 
             // lblQtdModulos0
             // 
-            this.lblQtdModulos0.AutoSize = true;
-            this.lblQtdModulos0.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblQtdModulos0.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblQtdModulos0.Text = "12 usuários";
-            this.lblQtdModulos0.TabIndex = 1;
-            this.lblQtdModulos0.Name = "lblQtdModulos0";
+            lblQtdModulos0.AutoSize = true;
+            lblQtdModulos0.ForeColor = Color.FromArgb(91, 102, 117);
+            lblQtdModulos0.Location = new Point(303, 0);
+            lblQtdModulos0.Margin = new Padding(0, 0, 0, 10);
+            lblQtdModulos0.Name = "lblQtdModulos0";
+            lblQtdModulos0.Size = new Size(80, 19);
+            lblQtdModulos0.TabIndex = 1;
+            lblQtdModulos0.Text = "12 usuários";
             // 
             // lblItemModulos1
             // 
-            this.lblItemModulos1.AutoSize = true;
-            this.lblItemModulos1.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblItemModulos1.Text = "Exemplo 2";
-            this.lblItemModulos1.TabIndex = 2;
-            this.lblItemModulos1.Name = "lblItemModulos1";
+            lblItemModulos1.AutoSize = true;
+            lblItemModulos1.Location = new Point(0, 29);
+            lblItemModulos1.Margin = new Padding(0, 0, 0, 10);
+            lblItemModulos1.Name = "lblItemModulos1";
+            lblItemModulos1.Size = new Size(72, 19);
+            lblItemModulos1.TabIndex = 2;
+            lblItemModulos1.Text = "Exemplo 2";
             // 
             // lblQtdModulos1
             // 
-            this.lblQtdModulos1.AutoSize = true;
-            this.lblQtdModulos1.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblQtdModulos1.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblQtdModulos1.Text = "8 usuários";
-            this.lblQtdModulos1.TabIndex = 3;
-            this.lblQtdModulos1.Name = "lblQtdModulos1";
+            lblQtdModulos1.AutoSize = true;
+            lblQtdModulos1.ForeColor = Color.FromArgb(91, 102, 117);
+            lblQtdModulos1.Location = new Point(303, 29);
+            lblQtdModulos1.Margin = new Padding(0, 0, 0, 10);
+            lblQtdModulos1.Name = "lblQtdModulos1";
+            lblQtdModulos1.Size = new Size(72, 19);
+            lblQtdModulos1.TabIndex = 3;
+            lblQtdModulos1.Text = "8 usuários";
             // 
             // lblItemModulos2
             // 
-            this.lblItemModulos2.AutoSize = true;
-            this.lblItemModulos2.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblItemModulos2.Text = "Exemplo 3";
-            this.lblItemModulos2.TabIndex = 4;
-            this.lblItemModulos2.Name = "lblItemModulos2";
+            lblItemModulos2.AutoSize = true;
+            lblItemModulos2.Location = new Point(0, 58);
+            lblItemModulos2.Margin = new Padding(0, 0, 0, 10);
+            lblItemModulos2.Name = "lblItemModulos2";
+            lblItemModulos2.Size = new Size(72, 19);
+            lblItemModulos2.TabIndex = 4;
+            lblItemModulos2.Text = "Exemplo 3";
             // 
             // lblQtdModulos2
             // 
-            this.lblQtdModulos2.AutoSize = true;
-            this.lblQtdModulos2.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblQtdModulos2.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
-            this.lblQtdModulos2.Text = "5 usuários";
-            this.lblQtdModulos2.TabIndex = 5;
-            this.lblQtdModulos2.Name = "lblQtdModulos2";
+            lblQtdModulos2.AutoSize = true;
+            lblQtdModulos2.ForeColor = Color.FromArgb(91, 102, 117);
+            lblQtdModulos2.Location = new Point(303, 58);
+            lblQtdModulos2.Margin = new Padding(0, 0, 0, 10);
+            lblQtdModulos2.Name = "lblQtdModulos2";
+            lblQtdModulos2.Size = new Size(72, 19);
+            lblQtdModulos2.TabIndex = 5;
+            lblQtdModulos2.Text = "5 usuários";
             // 
             // lblTituloModulos
             // 
-            this.lblTituloModulos.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblTituloModulos.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblTituloModulos.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.lblTituloModulos.Size = new System.Drawing.Size(0, 36);
-            this.lblTituloModulos.Text = "Módulos mais ligados";
-            this.lblTituloModulos.TabIndex = 1;
-            this.lblTituloModulos.Name = "lblTituloModulos";
+            lblTituloModulos.Dock = DockStyle.Top;
+            lblTituloModulos.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblTituloModulos.ForeColor = Color.FromArgb(27, 36, 48);
+            lblTituloModulos.Location = new Point(16, 16);
+            lblTituloModulos.Name = "lblTituloModulos";
+            lblTituloModulos.Size = new Size(434, 36);
+            lblTituloModulos.TabIndex = 1;
+            lblTituloModulos.Text = "Módulos mais ligados";
             // 
             // lblNota
             // 
-            this.lblNota.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.lblNota.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.lblNota.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblNota.Size = new System.Drawing.Size(0, 32);
-            this.lblNota.Text = "Somente números agregados: humor, diário e finanças pessoais nunca aparecem neste painel.";
-            this.lblNota.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblNota.TabIndex = 1;
-            this.lblNota.Name = "lblNota";
+            lblNota.Dock = DockStyle.Bottom;
+            lblNota.Font = new Font("Segoe UI", 9F);
+            lblNota.ForeColor = Color.FromArgb(91, 102, 117);
+            lblNota.Location = new Point(32, 652);
+            lblNota.Name = "lblNota";
+            lblNota.Size = new Size(936, 32);
+            lblNota.TabIndex = 1;
+            lblNota.Text = "Somente números agregados: humor, diário e finanças pessoais nunca aparecem neste painel";
+            lblNota.TextAlign = ContentAlignment.MiddleLeft;
             // 
             // tlpNumeros
             // 
-            this.tlpNumeros.ColumnCount = 4;
-            this.tlpNumeros.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
-            this.tlpNumeros.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
-            this.tlpNumeros.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
-            this.tlpNumeros.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
-            this.tlpNumeros.RowCount = 1;
-            this.tlpNumeros.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpNumeros.Dock = System.Windows.Forms.DockStyle.Top;
-            this.tlpNumeros.Size = new System.Drawing.Size(936, 136);
-            this.tlpNumeros.TabIndex = 2;
-            this.tlpNumeros.Name = "tlpNumeros";
-            this.tlpNumeros.Controls.Add(this.pnlCartaoAtivos, 0, 0);
-            this.tlpNumeros.Controls.Add(this.pnlCartaoNovos, 1, 0);
-            this.tlpNumeros.Controls.Add(this.pnlCartaoTotal, 2, 0);
-            this.tlpNumeros.Controls.Add(this.pnlCartaoSuspensas, 3, 0);
+            tlpNumeros.ColumnCount = 4;
+            tlpNumeros.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
+            tlpNumeros.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
+            tlpNumeros.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
+            tlpNumeros.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
+            tlpNumeros.Controls.Add(pnlCartaoAtivos, 0, 0);
+            tlpNumeros.Controls.Add(pnlCartaoNovos, 1, 0);
+            tlpNumeros.Controls.Add(pnlCartaoTotal, 2, 0);
+            tlpNumeros.Controls.Add(pnlCartaoSuspensas, 3, 0);
+            tlpNumeros.Dock = DockStyle.Top;
+            tlpNumeros.Location = new Point(32, 168);
+            tlpNumeros.Name = "tlpNumeros";
+            tlpNumeros.RowCount = 1;
+            tlpNumeros.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+            tlpNumeros.Size = new Size(936, 136);
+            tlpNumeros.TabIndex = 2;
             // 
             // pnlCartaoAtivos
             // 
-            this.pnlCartaoAtivos.BackColor = System.Drawing.Color.White;
-            this.pnlCartaoAtivos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlCartaoAtivos.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlCartaoAtivos.Margin = new System.Windows.Forms.Padding(0, 0, 16, 16);
-            this.pnlCartaoAtivos.Padding = new System.Windows.Forms.Padding(16, 16, 16, 16);
-            this.pnlCartaoAtivos.TabIndex = 0;
-            this.pnlCartaoAtivos.Name = "pnlCartaoAtivos";
-            this.pnlCartaoAtivos.Controls.Add(this.lblTituloAtivos);
-            this.pnlCartaoAtivos.Controls.Add(this.lblValorAtivos);
+            pnlCartaoAtivos.BackColor = Color.White;
+            pnlCartaoAtivos.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoAtivos.Controls.Add(lblTituloAtivos);
+            pnlCartaoAtivos.Controls.Add(lblValorAtivos);
+            pnlCartaoAtivos.Dock = DockStyle.Fill;
+            pnlCartaoAtivos.Location = new Point(0, 0);
+            pnlCartaoAtivos.Margin = new Padding(0, 0, 16, 16);
+            pnlCartaoAtivos.Name = "pnlCartaoAtivos";
+            pnlCartaoAtivos.Padding = new Padding(16);
+            pnlCartaoAtivos.Size = new Size(218, 120);
+            pnlCartaoAtivos.TabIndex = 0;
             // 
             // lblTituloAtivos
             // 
-            this.lblTituloAtivos.AutoSize = true;
-            this.lblTituloAtivos.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblTituloAtivos.Location = new System.Drawing.Point(16, 14);
-            this.lblTituloAtivos.Text = "Usuários ativos (30 dias)";
-            this.lblTituloAtivos.TabIndex = 0;
-            this.lblTituloAtivos.Name = "lblTituloAtivos";
+            lblTituloAtivos.AutoSize = true;
+            lblTituloAtivos.ForeColor = Color.FromArgb(91, 102, 117);
+            lblTituloAtivos.Location = new Point(16, 14);
+            lblTituloAtivos.Name = "lblTituloAtivos";
+            lblTituloAtivos.Size = new Size(158, 19);
+            lblTituloAtivos.TabIndex = 0;
+            lblTituloAtivos.Text = "Usuários ativos (30 dias)";
             // 
             // lblValorAtivos
             // 
-            this.lblValorAtivos.AutoSize = true;
-            this.lblValorAtivos.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
-            this.lblValorAtivos.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.lblValorAtivos.Location = new System.Drawing.Point(14, 44);
-            this.lblValorAtivos.Text = "0";
-            this.lblValorAtivos.TabIndex = 1;
-            this.lblValorAtivos.Name = "lblValorAtivos";
+            lblValorAtivos.AutoSize = true;
+            lblValorAtivos.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
+            lblValorAtivos.ForeColor = Color.FromArgb(27, 36, 48);
+            lblValorAtivos.Location = new Point(14, 44);
+            lblValorAtivos.Name = "lblValorAtivos";
+            lblValorAtivos.Size = new Size(38, 45);
+            lblValorAtivos.TabIndex = 1;
+            lblValorAtivos.Text = "0";
             // 
             // pnlCartaoNovos
             // 
-            this.pnlCartaoNovos.BackColor = System.Drawing.Color.White;
-            this.pnlCartaoNovos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlCartaoNovos.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlCartaoNovos.Margin = new System.Windows.Forms.Padding(0, 0, 16, 16);
-            this.pnlCartaoNovos.Padding = new System.Windows.Forms.Padding(16, 16, 16, 16);
-            this.pnlCartaoNovos.TabIndex = 1;
-            this.pnlCartaoNovos.Name = "pnlCartaoNovos";
-            this.pnlCartaoNovos.Controls.Add(this.lblTituloNovos);
-            this.pnlCartaoNovos.Controls.Add(this.lblValorNovos);
+            pnlCartaoNovos.BackColor = Color.White;
+            pnlCartaoNovos.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoNovos.Controls.Add(lblTituloNovos);
+            pnlCartaoNovos.Controls.Add(lblValorNovos);
+            pnlCartaoNovos.Dock = DockStyle.Fill;
+            pnlCartaoNovos.Location = new Point(234, 0);
+            pnlCartaoNovos.Margin = new Padding(0, 0, 16, 16);
+            pnlCartaoNovos.Name = "pnlCartaoNovos";
+            pnlCartaoNovos.Padding = new Padding(16);
+            pnlCartaoNovos.Size = new Size(218, 120);
+            pnlCartaoNovos.TabIndex = 1;
             // 
             // lblTituloNovos
             // 
-            this.lblTituloNovos.AutoSize = true;
-            this.lblTituloNovos.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblTituloNovos.Location = new System.Drawing.Point(16, 14);
-            this.lblTituloNovos.Text = "Novos cadastros (30 dias)";
-            this.lblTituloNovos.TabIndex = 0;
-            this.lblTituloNovos.Name = "lblTituloNovos";
+            lblTituloNovos.AutoSize = true;
+            lblTituloNovos.ForeColor = Color.FromArgb(91, 102, 117);
+            lblTituloNovos.Location = new Point(16, 14);
+            lblTituloNovos.Name = "lblTituloNovos";
+            lblTituloNovos.Size = new Size(166, 19);
+            lblTituloNovos.TabIndex = 0;
+            lblTituloNovos.Text = "Novos cadastros (30 dias)";
             // 
             // lblValorNovos
             // 
-            this.lblValorNovos.AutoSize = true;
-            this.lblValorNovos.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
-            this.lblValorNovos.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.lblValorNovos.Location = new System.Drawing.Point(14, 44);
-            this.lblValorNovos.Text = "0";
-            this.lblValorNovos.TabIndex = 1;
-            this.lblValorNovos.Name = "lblValorNovos";
+            lblValorNovos.AutoSize = true;
+            lblValorNovos.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
+            lblValorNovos.ForeColor = Color.FromArgb(27, 36, 48);
+            lblValorNovos.Location = new Point(14, 44);
+            lblValorNovos.Name = "lblValorNovos";
+            lblValorNovos.Size = new Size(38, 45);
+            lblValorNovos.TabIndex = 1;
+            lblValorNovos.Text = "0";
             // 
             // pnlCartaoTotal
             // 
-            this.pnlCartaoTotal.BackColor = System.Drawing.Color.White;
-            this.pnlCartaoTotal.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlCartaoTotal.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlCartaoTotal.Margin = new System.Windows.Forms.Padding(0, 0, 16, 16);
-            this.pnlCartaoTotal.Padding = new System.Windows.Forms.Padding(16, 16, 16, 16);
-            this.pnlCartaoTotal.TabIndex = 2;
-            this.pnlCartaoTotal.Name = "pnlCartaoTotal";
-            this.pnlCartaoTotal.Controls.Add(this.lblTituloTotal);
-            this.pnlCartaoTotal.Controls.Add(this.lblValorTotal);
+            pnlCartaoTotal.BackColor = Color.White;
+            pnlCartaoTotal.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoTotal.Controls.Add(lblTituloTotal);
+            pnlCartaoTotal.Controls.Add(lblValorTotal);
+            pnlCartaoTotal.Dock = DockStyle.Fill;
+            pnlCartaoTotal.Location = new Point(468, 0);
+            pnlCartaoTotal.Margin = new Padding(0, 0, 16, 16);
+            pnlCartaoTotal.Name = "pnlCartaoTotal";
+            pnlCartaoTotal.Padding = new Padding(16);
+            pnlCartaoTotal.Size = new Size(218, 120);
+            pnlCartaoTotal.TabIndex = 2;
             // 
             // lblTituloTotal
             // 
-            this.lblTituloTotal.AutoSize = true;
-            this.lblTituloTotal.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblTituloTotal.Location = new System.Drawing.Point(16, 14);
-            this.lblTituloTotal.Text = "Total de usuários";
-            this.lblTituloTotal.TabIndex = 0;
-            this.lblTituloTotal.Name = "lblTituloTotal";
+            lblTituloTotal.AutoSize = true;
+            lblTituloTotal.ForeColor = Color.FromArgb(91, 102, 117);
+            lblTituloTotal.Location = new Point(16, 14);
+            lblTituloTotal.Name = "lblTituloTotal";
+            lblTituloTotal.Size = new Size(112, 19);
+            lblTituloTotal.TabIndex = 0;
+            lblTituloTotal.Text = "Total de usuários";
             // 
             // lblValorTotal
             // 
-            this.lblValorTotal.AutoSize = true;
-            this.lblValorTotal.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
-            this.lblValorTotal.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.lblValorTotal.Location = new System.Drawing.Point(14, 44);
-            this.lblValorTotal.Text = "0";
-            this.lblValorTotal.TabIndex = 1;
-            this.lblValorTotal.Name = "lblValorTotal";
+            lblValorTotal.AutoSize = true;
+            lblValorTotal.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
+            lblValorTotal.ForeColor = Color.FromArgb(27, 36, 48);
+            lblValorTotal.Location = new Point(14, 44);
+            lblValorTotal.Name = "lblValorTotal";
+            lblValorTotal.Size = new Size(38, 45);
+            lblValorTotal.TabIndex = 1;
+            lblValorTotal.Text = "0";
             // 
             // pnlCartaoSuspensas
             // 
-            this.pnlCartaoSuspensas.BackColor = System.Drawing.Color.White;
-            this.pnlCartaoSuspensas.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlCartaoSuspensas.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlCartaoSuspensas.Margin = new System.Windows.Forms.Padding(0, 0, 0, 16);
-            this.pnlCartaoSuspensas.Padding = new System.Windows.Forms.Padding(16, 16, 16, 16);
-            this.pnlCartaoSuspensas.TabIndex = 3;
-            this.pnlCartaoSuspensas.Name = "pnlCartaoSuspensas";
-            this.pnlCartaoSuspensas.Controls.Add(this.lblTituloSuspensas);
-            this.pnlCartaoSuspensas.Controls.Add(this.lblValorSuspensas);
+            pnlCartaoSuspensas.BackColor = Color.White;
+            pnlCartaoSuspensas.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoSuspensas.Controls.Add(lblTituloSuspensas);
+            pnlCartaoSuspensas.Controls.Add(lblValorSuspensas);
+            pnlCartaoSuspensas.Dock = DockStyle.Fill;
+            pnlCartaoSuspensas.Location = new Point(702, 0);
+            pnlCartaoSuspensas.Margin = new Padding(0, 0, 0, 16);
+            pnlCartaoSuspensas.Name = "pnlCartaoSuspensas";
+            pnlCartaoSuspensas.Padding = new Padding(16);
+            pnlCartaoSuspensas.Size = new Size(234, 120);
+            pnlCartaoSuspensas.TabIndex = 3;
             // 
             // lblTituloSuspensas
             // 
-            this.lblTituloSuspensas.AutoSize = true;
-            this.lblTituloSuspensas.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblTituloSuspensas.Location = new System.Drawing.Point(16, 14);
-            this.lblTituloSuspensas.Text = "Contas suspensas";
-            this.lblTituloSuspensas.TabIndex = 0;
-            this.lblTituloSuspensas.Name = "lblTituloSuspensas";
+            lblTituloSuspensas.AutoSize = true;
+            lblTituloSuspensas.ForeColor = Color.FromArgb(91, 102, 117);
+            lblTituloSuspensas.Location = new Point(16, 14);
+            lblTituloSuspensas.Name = "lblTituloSuspensas";
+            lblTituloSuspensas.Size = new Size(118, 19);
+            lblTituloSuspensas.TabIndex = 0;
+            lblTituloSuspensas.Text = "Contas suspensas";
             // 
             // lblValorSuspensas
             // 
-            this.lblValorSuspensas.AutoSize = true;
-            this.lblValorSuspensas.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
-            this.lblValorSuspensas.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.lblValorSuspensas.Location = new System.Drawing.Point(14, 44);
-            this.lblValorSuspensas.Text = "0";
-            this.lblValorSuspensas.TabIndex = 1;
-            this.lblValorSuspensas.Name = "lblValorSuspensas";
+            lblValorSuspensas.AutoSize = true;
+            lblValorSuspensas.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
+            lblValorSuspensas.ForeColor = Color.FromArgb(27, 36, 48);
+            lblValorSuspensas.Location = new Point(14, 44);
+            lblValorSuspensas.Name = "lblValorSuspensas";
+            lblValorSuspensas.Size = new Size(38, 45);
+            lblValorSuspensas.TabIndex = 1;
+            lblValorSuspensas.Text = "0";
             // 
             // lblErro
             // 
-            this.lblErro.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblErro.ForeColor = System.Drawing.Color.FromArgb(180, 35, 24);
-            this.lblErro.Size = new System.Drawing.Size(0, 48);
-            this.lblErro.Text = "";
-            this.lblErro.Visible = false;
-            this.lblErro.TabIndex = 3;
-            this.lblErro.Name = "lblErro";
+            lblErro.Dock = DockStyle.Top;
+            lblErro.ForeColor = Color.FromArgb(180, 35, 24);
+            lblErro.Location = new Point(32, 120);
+            lblErro.Name = "lblErro";
+            lblErro.Size = new Size(936, 48);
+            lblErro.TabIndex = 3;
+            lblErro.Visible = false;
             // 
             // pnlCabecalho
             // 
-            this.pnlCabecalho.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlCabecalho.Size = new System.Drawing.Size(936, 92);
-            this.pnlCabecalho.TabIndex = 4;
-            this.pnlCabecalho.Name = "pnlCabecalho";
-            this.pnlCabecalho.Controls.Add(this.lblTitulo);
-            this.pnlCabecalho.Controls.Add(this.lblSubtitulo);
-            this.pnlCabecalho.Controls.Add(this.cboPeriodo);
+            pnlCabecalho.Controls.Add(lblTitulo);
+            pnlCabecalho.Controls.Add(lblSubtitulo);
+            pnlCabecalho.Controls.Add(cboPeriodo);
+            pnlCabecalho.Dock = DockStyle.Top;
+            pnlCabecalho.Location = new Point(32, 28);
+            pnlCabecalho.Name = "pnlCabecalho";
+            pnlCabecalho.Size = new Size(936, 92);
+            pnlCabecalho.TabIndex = 4;
             // 
             // lblTitulo
             // 
-            this.lblTitulo.AutoSize = true;
-            this.lblTitulo.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
-            this.lblTitulo.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.lblTitulo.Location = new System.Drawing.Point(0, 0);
-            this.lblTitulo.Text = "Visão geral";
-            this.lblTitulo.TabIndex = 0;
-            this.lblTitulo.Name = "lblTitulo";
+            lblTitulo.AutoSize = true;
+            lblTitulo.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            lblTitulo.ForeColor = Color.FromArgb(27, 36, 48);
+            lblTitulo.Location = new Point(0, 0);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(141, 32);
+            lblTitulo.TabIndex = 0;
+            lblTitulo.Text = "Visão geral";
             // 
             // lblSubtitulo
             // 
-            this.lblSubtitulo.AutoSize = true;
-            this.lblSubtitulo.Location = new System.Drawing.Point(0, 48);
-            this.lblSubtitulo.Text = "Uso do app em números agregados.";
-            this.lblSubtitulo.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblSubtitulo.TabIndex = 1;
-            this.lblSubtitulo.Name = "lblSubtitulo";
+            lblSubtitulo.AutoSize = true;
+            lblSubtitulo.ForeColor = Color.FromArgb(91, 102, 117);
+            lblSubtitulo.Location = new Point(0, 48);
+            lblSubtitulo.Name = "lblSubtitulo";
+            lblSubtitulo.Size = new Size(229, 19);
+            lblSubtitulo.TabIndex = 1;
+            lblSubtitulo.Text = "Uso do app em números agregados";
             // 
             // cboPeriodo
             // 
-            this.cboPeriodo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboPeriodo.FormattingEnabled = true;
-            this.cboPeriodo.Location = new System.Drawing.Point(766, 4);
-            this.cboPeriodo.Size = new System.Drawing.Size(170, 29);
-            this.cboPeriodo.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.cboPeriodo.Items.AddRange(new object[] {
-                        "Últimos 7 dias",
-                        "Últimos 30 dias",
-                        "Últimos 90 dias"});
-            this.cboPeriodo.SelectedIndex = 0;
-            this.cboPeriodo.TabIndex = 2;
-            this.cboPeriodo.Name = "cboPeriodo";
-            this.pnlCabecalho.ResumeLayout(false);
-            this.pnlCabecalho.PerformLayout();
-            this.pnlCartaoSuspensas.ResumeLayout(false);
-            this.pnlCartaoSuspensas.PerformLayout();
-            this.pnlCartaoTotal.ResumeLayout(false);
-            this.pnlCartaoTotal.PerformLayout();
-            this.pnlCartaoNovos.ResumeLayout(false);
-            this.pnlCartaoNovos.PerformLayout();
-            this.pnlCartaoAtivos.ResumeLayout(false);
-            this.pnlCartaoAtivos.PerformLayout();
-            this.tlpNumeros.ResumeLayout(false);
-            this.tlpNumeros.PerformLayout();
-            this.tlpModulos.ResumeLayout(false);
-            this.tlpModulos.PerformLayout();
-            this.pnlCartaoModulos.ResumeLayout(false);
-            this.pnlCartaoModulos.PerformLayout();
-            this.tlpHabitos.ResumeLayout(false);
-            this.tlpHabitos.PerformLayout();
-            this.pnlCartaoHabitos.ResumeLayout(false);
-            this.pnlCartaoHabitos.PerformLayout();
-            this.tlpRankings.ResumeLayout(false);
-            this.tlpRankings.PerformLayout();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            cboPeriodo.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            cboPeriodo.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboPeriodo.FormattingEnabled = true;
+            cboPeriodo.Items.AddRange(new object[] { "Últimos 7 dias", "Últimos 30 dias", "Últimos 90 dias" });
+            cboPeriodo.Location = new Point(766, 4);
+            cboPeriodo.Name = "cboPeriodo";
+            cboPeriodo.Size = new Size(170, 25);
+            cboPeriodo.TabIndex = 2;
+            // 
+            // UcVisaoGeral
+            // 
+            AutoScaleDimensions = new SizeF(96F, 96F);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            BackColor = Color.FromArgb(246, 247, 249);
+            Controls.Add(tlpRankings);
+            Controls.Add(lblNota);
+            Controls.Add(tlpNumeros);
+            Controls.Add(lblErro);
+            Controls.Add(pnlCabecalho);
+            Font = new Font("Segoe UI", 10F);
+            Name = "UcVisaoGeral";
+            Padding = new Padding(32, 28, 32, 16);
+            Size = new Size(1000, 700);
+            tlpRankings.ResumeLayout(false);
+            pnlCartaoHabitos.ResumeLayout(false);
+            pnlCartaoHabitos.PerformLayout();
+            tlpHabitos.ResumeLayout(false);
+            tlpHabitos.PerformLayout();
+            pnlCartaoModulos.ResumeLayout(false);
+            pnlCartaoModulos.PerformLayout();
+            tlpModulos.ResumeLayout(false);
+            tlpModulos.PerformLayout();
+            tlpNumeros.ResumeLayout(false);
+            pnlCartaoAtivos.ResumeLayout(false);
+            pnlCartaoAtivos.PerformLayout();
+            pnlCartaoNovos.ResumeLayout(false);
+            pnlCartaoNovos.PerformLayout();
+            pnlCartaoTotal.ResumeLayout(false);
+            pnlCartaoTotal.PerformLayout();
+            pnlCartaoSuspensas.ResumeLayout(false);
+            pnlCartaoSuspensas.PerformLayout();
+            pnlCabecalho.ResumeLayout(false);
+            pnlCabecalho.PerformLayout();
+            ResumeLayout(false);
         }
 
         #endregion

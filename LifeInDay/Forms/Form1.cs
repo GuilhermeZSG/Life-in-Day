@@ -1,5 +1,7 @@
+using System;
 using System.Linq;
-using LifeInDay.Telas;
+using System.Windows.Forms;
+using TelasDesigner;
 
 namespace LifeInDay
 {
@@ -8,22 +10,19 @@ namespace LifeInDay
         public Form1()
         {
             InitializeComponent();
-        }
 
-        private void icbCategorias_Click(object sender, EventArgs e)
-        {
+            icbVisaoGeral.Click += (s, e) => AbrirTela(new UcVisaoGeral());
 
-        }
-
-        private void btnSair_Click(object sender, EventArgs e)
-        {
-            var resposta = MessageBox.Show("Deseja sair?", "Sair",
-            MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-
-            if (resposta == DialogResult.Yes)
+            btnSair.Click += (s, e) =>
             {
-                Application.Restart();
-            }
+                var resposta = MessageBox.Show("Deseja sair?", "Sair",
+                    MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+                if (resposta == DialogResult.Yes)
+                    Application.Restart();
+            };
+
+            AbrirTela(new UcVisaoGeral());
         }
 
         private void AbrirTela(Control tela)
@@ -31,20 +30,8 @@ namespace LifeInDay
             foreach (Control c in pnlConteudo.Controls.Cast<Control>().ToList())
                 c.Dispose();
 
-            if (tela is Form form)
-            {
-                form.TopLevel = false;
-                form.FormBorderStyle = FormBorderStyle.None;
-            }
-
             tela.Dock = DockStyle.Fill;
             pnlConteudo.Controls.Add(tela);
-            tela.Show();
-        }
-
-        private void icbVisaoGeral_Click(object sender, EventArgs e)
-        {
-            AbrirTela(new TelaVisaoGeral());
         }
     }
 }

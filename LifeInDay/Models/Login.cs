@@ -5,7 +5,7 @@ using System;
 namespace LifeInDay.Models
 {
     [Table("usuarios")]
-    public class Usuario
+    public class User
     {
         [Key]
         [Column("id")]
