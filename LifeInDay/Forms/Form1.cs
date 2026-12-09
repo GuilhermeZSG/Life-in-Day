@@ -12,6 +12,7 @@ namespace LifeInDay
             InitializeComponent();
 
             icbVisaoGeral.Click += (s, e) => AbrirTela(new UcVisaoGeral());
+            icbUsuarios.Click += (s, e) => AbrirTela(new UcUsuarios());
 
             btnSair.Click += (s, e) =>
             {
