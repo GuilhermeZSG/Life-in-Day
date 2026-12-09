@@ -73,7 +73,7 @@
             btnSair.TabIndex = 18;
             btnSair.Text = "Sair";
             btnSair.UseVisualStyleBackColor = true;
-            btnSair.Click += btnSair_Click;
+            btnSair.Click += BtnSair_Click;
             // 
             // label3
             // 

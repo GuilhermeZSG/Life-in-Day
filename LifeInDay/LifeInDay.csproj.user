@@ -19,7 +19,7 @@
     <Compile Update="Telas\TelaVisaoGeral.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Update="Telas\UcCategoriasPadrao.cs">
+    <Compile Update="Telas\CategoriasPadrao.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="Telas\UcHabitosPadrao.cs">

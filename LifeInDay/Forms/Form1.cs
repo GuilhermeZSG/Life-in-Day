@@ -1,5 +1,6 @@
 using System.Linq;
 using LifeInDay.Telas;
+using TelasDesigner;
 
 namespace LifeInDay
 {
@@ -12,10 +13,10 @@ namespace LifeInDay
 
         private void icbCategorias_Click(object sender, EventArgs e)
         {
-
+            AbrirTela(new CategoriasPadrao());
         }
 
-        private void btnSair_Click(object sender, EventArgs e)
+        private void BtnSair_Click(object sender, EventArgs e)
         {
             var resposta = MessageBox.Show("Deseja sair?", "Sair",
             MessageBoxButtons.YesNo, MessageBoxIcon.Question);
