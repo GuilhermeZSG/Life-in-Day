@@ -42,22 +42,24 @@
             notifyIcon1 = new NotifyIcon(components);
             panel2 = new Panel();
             pnlConteudo = new Panel();
+            pnlLogo = new Panel();
+            pnlPerfil = new Panel();
             pnlMenu.SuspendLayout();
             panel2.SuspendLayout();
+            pnlLogo.SuspendLayout();
+            pnlPerfil.SuspendLayout();
             SuspendLayout();
             // 
             // pnlMenu
             // 
-            pnlMenu.BackColor = Color.FromArgb(255, 160, 255);
-            pnlMenu.Controls.Add(btnSair);
-            pnlMenu.Controls.Add(label3);
+            pnlMenu.BackColor = Color.FromArgb(220, 198, 240);
+            pnlMenu.Controls.Add(pnlPerfil);
+            pnlMenu.Controls.Add(pnlLogo);
             pnlMenu.Controls.Add(icbHistorico);
             pnlMenu.Controls.Add(icbCategorias);
             pnlMenu.Controls.Add(icbHabitos);
             pnlMenu.Controls.Add(icbUsuarios);
             pnlMenu.Controls.Add(icbVisaoGeral);
-            pnlMenu.Controls.Add(label2);
-            pnlMenu.Controls.Add(label1);
             pnlMenu.Dock = DockStyle.Left;
             pnlMenu.Location = new Point(0, 0);
             pnlMenu.Name = "pnlMenu";
@@ -66,7 +68,7 @@
             // 
             // btnSair
             // 
-            btnSair.Location = new Point(8, 549);
+            btnSair.Location = new Point(77, 51);
             btnSair.Margin = new Padding(2);
             btnSair.Name = "btnSair";
             btnSair.Size = new Size(78, 20);
@@ -79,7 +81,7 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(8, 526);
+            label3.Location = new Point(58, 18);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
             label3.Size = new Size(120, 21);
@@ -183,7 +185,7 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI Light", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label2.Location = new Point(13, 39);
+            label2.Location = new Point(12, 39);
             label2.Name = "label2";
             label2.Size = new Size(98, 13);
             label2.TabIndex = 2;
@@ -193,7 +195,8 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(13, 9);
+            label1.ForeColor = Color.Black;
+            label1.Location = new Point(12, 9);
             label1.Name = "label1";
             label1.Size = new Size(117, 30);
             label1.TabIndex = 1;
@@ -223,6 +226,24 @@
             pnlConteudo.Size = new Size(914, 589);
             pnlConteudo.TabIndex = 0;
             // 
+            // pnlLogo
+            // 
+            pnlLogo.Controls.Add(label1);
+            pnlLogo.Controls.Add(label2);
+            pnlLogo.Location = new Point(0, 0);
+            pnlLogo.Name = "pnlLogo";
+            pnlLogo.Size = new Size(239, 74);
+            pnlLogo.TabIndex = 19;
+            // 
+            // pnlPerfil
+            // 
+            pnlPerfil.Controls.Add(label3);
+            pnlPerfil.Controls.Add(btnSair);
+            pnlPerfil.Location = new Point(0, 498);
+            pnlPerfil.Name = "pnlPerfil";
+            pnlPerfil.Size = new Size(239, 91);
+            pnlPerfil.TabIndex = 20;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -235,8 +256,11 @@
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Life in Day";
             pnlMenu.ResumeLayout(false);
-            pnlMenu.PerformLayout();
             panel2.ResumeLayout(false);
+            pnlLogo.ResumeLayout(false);
+            pnlLogo.PerformLayout();
+            pnlPerfil.ResumeLayout(false);
+            pnlPerfil.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -255,5 +279,7 @@
         private Button btnSair;
         private Label label3;
         private Panel pnlConteudo;
+        private Panel pnlLogo;
+        private Panel pnlPerfil;
     }
 }
