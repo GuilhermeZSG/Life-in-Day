@@ -73,7 +73,6 @@
             btnSair.TabIndex = 18;
             btnSair.Text = "Sair";
             btnSair.UseVisualStyleBackColor = true;
-            btnSair.Click += btnSair_Click;
             // 
             // label3
             // 
@@ -121,7 +120,6 @@
             icbCategorias.Text = "Categorias";
             icbCategorias.TextImageRelation = TextImageRelation.TextBeforeImage;
             icbCategorias.UseVisualStyleBackColor = false;
-            icbCategorias.Click += icbCategorias_Click;
             // 
             // icbHabitos
             // 
@@ -177,7 +175,6 @@
             icbVisaoGeral.TextAlign = ContentAlignment.MiddleRight;
             icbVisaoGeral.TextImageRelation = TextImageRelation.TextBeforeImage;
             icbVisaoGeral.UseVisualStyleBackColor = false;
-            icbVisaoGeral.Click += icbVisaoGeral_Click;
             // 
             // label2
             // 
