@@ -41,6 +41,7 @@ namespace LifeInDay.Forms
                 }
 
                 MessageBox.Show($"Bem-vindo, {u.Nome}!");
+                Sessao.AdminId = u.IdUsuario;
                 DialogResult = DialogResult.OK;   // fecha o login e abre o Form1
             }
             catch (Exception ex)

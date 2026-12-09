@@ -436,6 +436,7 @@ INSERT INTO categorias (usuario_id, nome, tipo) VALUES
   
   SHOW DATABASES;
   
+  -- ADICIONADO 09\12\2026
 USE vida_em_dia;
 
 INSERT INTO habitos (usuario_id, nome, tipo)
@@ -447,3 +448,20 @@ SELECT id, 'habitos' FROM usuarios WHERE email = 'admin';
 INSERT INTO vida_em_dia.habitos (usuario_id, nome, tipo)
 SELECT id, 'Beber água', 'quantidade'
 FROM vida_em_dia.usuarios WHERE email = 'admin';
+
+INSERT INTO vida_em_dia.usuarios (nome, email, senha_hash) VALUES
+ ('Ana Souza',   'ana@exemplo.com',   'teste'),
+ ('Bruno Lima',  'bruno@exemplo.com', 'teste'),
+ ('Carla Nunes', 'carla@exemplo.com', 'teste');
+ 
+ UPDATE vida_em_dia.usuarios SET status = 'suspenso' WHERE email = 'carla@exemplo.com';
+
+INSERT IGNORE INTO vida_em_dia.registros_diarios (usuario_id, data)
+SELECT id, CURDATE() FROM vida_em_dia.usuarios
+WHERE email IN ('ana@exemplo.com', 'bruno@exemplo.com');
+
+INSERT INTO vida_em_dia.habitos (usuario_id, nome, tipo)
+SELECT id, 'Beber água', 'quantidade' FROM vida_em_dia.usuarios WHERE perfil = 'usuario';
+
+INSERT IGNORE INTO vida_em_dia.modulos_usuario (usuario_id, modulo)
+SELECT id, 'habitos' FROM vida_em_dia.usuarios WHERE perfil = 'usuario';
