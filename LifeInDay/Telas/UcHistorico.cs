@@ -42,7 +42,9 @@ namespace TelasDesigner
         {
             ["suspender_usuario"] = "Suspender usuário",
             ["reativar_usuario"] = "Reativar usuário",
-            ["excluir_usuario"] = "Excluir usuário"
+            ["excluir_usuario"] = "Excluir usuário",
+            ["criar_habito_padrao"] = "Criar hábito padrão",
+            ["editar_habito_padrao"] = "Editar hábito padrão"
         };
 
         private bool _pronto = false;

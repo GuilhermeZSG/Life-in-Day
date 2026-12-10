@@ -23,198 +23,201 @@ namespace TelasDesigner
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle estiloColumngrade = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle estiloDefaulgrade = new System.Windows.Forms.DataGridViewCellStyle();
-            this.grade_nome = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.grade_tipo = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.grade_unidade = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.grade_meta = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.grade_situacao = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.grade = new System.Windows.Forms.DataGridView();
-            this.lblNota = new System.Windows.Forms.Label();
-            this.pnlFerramentas = new System.Windows.Forms.Panel();
-            this.btnEditar = new System.Windows.Forms.Button();
-            this.pnlCabecalho = new System.Windows.Forms.Panel();
-            this.lblTitulo = new System.Windows.Forms.Label();
-            this.lblSubtitulo = new System.Windows.Forms.Label();
-            this.btnNovo = new System.Windows.Forms.Button();
-            ((System.ComponentModel.ISupportInitialize)(this.grade)).BeginInit();
-            this.SuspendLayout();
-            this.pnlFerramentas.SuspendLayout();
-            this.pnlCabecalho.SuspendLayout();
-            // 
-            // UcHabitosPadrao
-            // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.Color.FromArgb(246, 247, 249);
-            this.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.Padding = new System.Windows.Forms.Padding(32, 28, 32, 16);
-            this.Size = new System.Drawing.Size(1000, 700);
-            this.Name = "UcHabitosPadrao";
-            this.Controls.Add(this.grade);
-            this.Controls.Add(this.lblNota);
-            this.Controls.Add(this.pnlFerramentas);
-            this.Controls.Add(this.pnlCabecalho);
-            // 
-            // grade
-            // 
-            estiloColumngrade.BackColor = System.Drawing.Color.FromArgb(246, 247, 249);
-            estiloColumngrade.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            estiloColumngrade.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            estiloColumngrade.SelectionBackColor = System.Drawing.Color.FromArgb(246, 247, 249);
-            estiloColumngrade.SelectionForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.grade.ColumnHeadersDefaultCellStyle = estiloColumngrade;
-            estiloDefaulgrade.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            estiloDefaulgrade.SelectionBackColor = System.Drawing.Color.FromArgb(230, 244, 241);
-            estiloDefaulgrade.SelectionForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.grade.DefaultCellStyle = estiloDefaulgrade;
-            this.grade.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-                this.grade_nome,
-                this.grade_tipo,
-                this.grade_unidade,
-                this.grade_meta,
-                this.grade_situacao});
-            this.grade.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.grade.ReadOnly = true;
-            this.grade.AllowUserToAddRows = false;
-            this.grade.AllowUserToDeleteRows = false;
-            this.grade.RowHeadersWidth = 51;
-            this.grade.RowTemplate.Height = 38;
-            this.grade.AllowUserToResizeRows = false;
-            this.grade.RowHeadersVisible = false;
-            this.grade.MultiSelect = false;
-            this.grade.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.grade.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.grade.BackgroundColor = System.Drawing.Color.White;
-            this.grade.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.grade.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
-            this.grade.GridColor = System.Drawing.Color.FromArgb(226, 230, 236);
-            this.grade.EnableHeadersVisualStyles = false;
-            this.grade.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            this.grade.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            this.grade.ColumnHeadersHeight = 38;
-            this.grade.TabIndex = 0;
-            this.grade.Name = "grade";
-            // 
-            // lblNota
-            // 
-            this.lblNota.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.lblNota.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.lblNota.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblNota.Size = new System.Drawing.Size(0, 32);
-            this.lblNota.Text = "Os hábitos inativos continuam existindo, mas deixam de ser oferecidos aos usuários.";
-            this.lblNota.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblNota.TabIndex = 1;
-            this.lblNota.Name = "lblNota";
-            // 
-            // pnlFerramentas
-            // 
-            this.pnlFerramentas.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlFerramentas.Size = new System.Drawing.Size(936, 52);
-            this.pnlFerramentas.TabIndex = 2;
-            this.pnlFerramentas.Name = "pnlFerramentas";
-            this.pnlFerramentas.Controls.Add(this.btnEditar);
-            // 
-            // btnEditar
-            // 
-            this.btnEditar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEditar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEditar.Location = new System.Drawing.Point(0, 0);
-            this.btnEditar.Size = new System.Drawing.Size(100, 40);
-            this.btnEditar.Text = "Editar";
-            this.btnEditar.UseVisualStyleBackColor = false;
-            this.btnEditar.BackColor = System.Drawing.Color.White;
-            this.btnEditar.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.btnEditar.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(213, 218, 225);
-            this.btnEditar.TabIndex = 0;
-            this.btnEditar.Name = "btnEditar";
-            // 
-            // pnlCabecalho
-            // 
-            this.pnlCabecalho.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlCabecalho.Size = new System.Drawing.Size(936, 92);
-            this.pnlCabecalho.TabIndex = 3;
-            this.pnlCabecalho.Name = "pnlCabecalho";
-            this.pnlCabecalho.Controls.Add(this.lblTitulo);
-            this.pnlCabecalho.Controls.Add(this.lblSubtitulo);
-            this.pnlCabecalho.Controls.Add(this.btnNovo);
-            // 
-            // lblTitulo
-            // 
-            this.lblTitulo.AutoSize = true;
-            this.lblTitulo.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
-            this.lblTitulo.ForeColor = System.Drawing.Color.FromArgb(27, 36, 48);
-            this.lblTitulo.Location = new System.Drawing.Point(0, 0);
-            this.lblTitulo.Text = "Hábitos padrão";
-            this.lblTitulo.TabIndex = 0;
-            this.lblTitulo.Name = "lblTitulo";
-            // 
-            // lblSubtitulo
-            // 
-            this.lblSubtitulo.AutoSize = true;
-            this.lblSubtitulo.Location = new System.Drawing.Point(0, 48);
-            this.lblSubtitulo.Text = "Hábitos pré-prontos que o usuário pode ativar. Eles só aparecem para ele quando ele escolhe ativá-los.";
-            this.lblSubtitulo.ForeColor = System.Drawing.Color.FromArgb(91, 102, 117);
-            this.lblSubtitulo.TabIndex = 1;
-            this.lblSubtitulo.Name = "lblSubtitulo";
-            // 
-            // btnNovo
-            // 
-            this.btnNovo.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnNovo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNovo.Location = new System.Drawing.Point(774, 4);
-            this.btnNovo.Size = new System.Drawing.Size(162, 40);
-            this.btnNovo.Text = "Novo hábito padrão";
-            this.btnNovo.UseVisualStyleBackColor = false;
-            this.btnNovo.BackColor = System.Drawing.Color.FromArgb(15, 118, 110);
-            this.btnNovo.ForeColor = System.Drawing.Color.White;
-            this.btnNovo.FlatAppearance.BorderSize = 0;
-            this.btnNovo.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.btnNovo.TabIndex = 2;
-            this.btnNovo.Name = "btnNovo";
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            grade_nome = new DataGridViewTextBoxColumn();
+            grade_tipo = new DataGridViewTextBoxColumn();
+            grade_unidade = new DataGridViewTextBoxColumn();
+            grade_meta = new DataGridViewTextBoxColumn();
+            grade_situacao = new DataGridViewTextBoxColumn();
+            grade = new DataGridView();
+            lblNota = new Label();
+            pnlFerramentas = new Panel();
+            btnEditar = new Button();
+            pnlCabecalho = new Panel();
+            lblTitulo = new Label();
+            lblSubtitulo = new Label();
+            btnNovo = new Button();
+            ((System.ComponentModel.ISupportInitialize)grade).BeginInit();
+            pnlFerramentas.SuspendLayout();
+            pnlCabecalho.SuspendLayout();
+            SuspendLayout();
             // 
             // grade_nome
             // 
-            this.grade_nome.HeaderText = "Nome";
-            this.grade_nome.MinimumWidth = 6;
-            this.grade_nome.Name = "grade_nome";
-            this.grade_nome.ReadOnly = true;
+            grade_nome.HeaderText = "Nome";
+            grade_nome.MinimumWidth = 6;
+            grade_nome.Name = "grade_nome";
+            grade_nome.ReadOnly = true;
             // 
             // grade_tipo
             // 
-            this.grade_tipo.HeaderText = "Tipo";
-            this.grade_tipo.MinimumWidth = 6;
-            this.grade_tipo.Name = "grade_tipo";
-            this.grade_tipo.ReadOnly = true;
+            grade_tipo.HeaderText = "Tipo";
+            grade_tipo.MinimumWidth = 6;
+            grade_tipo.Name = "grade_tipo";
+            grade_tipo.ReadOnly = true;
             // 
             // grade_unidade
             // 
-            this.grade_unidade.HeaderText = "Unidade";
-            this.grade_unidade.MinimumWidth = 6;
-            this.grade_unidade.Name = "grade_unidade";
-            this.grade_unidade.ReadOnly = true;
+            grade_unidade.HeaderText = "Unidade";
+            grade_unidade.MinimumWidth = 6;
+            grade_unidade.Name = "grade_unidade";
+            grade_unidade.ReadOnly = true;
             // 
             // grade_meta
             // 
-            this.grade_meta.HeaderText = "Meta";
-            this.grade_meta.MinimumWidth = 6;
-            this.grade_meta.Name = "grade_meta";
-            this.grade_meta.ReadOnly = true;
+            grade_meta.HeaderText = "Meta";
+            grade_meta.MinimumWidth = 6;
+            grade_meta.Name = "grade_meta";
+            grade_meta.ReadOnly = true;
             // 
             // grade_situacao
             // 
-            this.grade_situacao.HeaderText = "Situação";
-            this.grade_situacao.MinimumWidth = 6;
-            this.grade_situacao.Name = "grade_situacao";
-            this.grade_situacao.ReadOnly = true;
-            ((System.ComponentModel.ISupportInitialize)(this.grade)).EndInit();
-            this.pnlCabecalho.ResumeLayout(false);
-            this.pnlCabecalho.PerformLayout();
-            this.pnlFerramentas.ResumeLayout(false);
-            this.pnlFerramentas.PerformLayout();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            grade_situacao.HeaderText = "Situação";
+            grade_situacao.MinimumWidth = 6;
+            grade_situacao.Name = "grade_situacao";
+            grade_situacao.ReadOnly = true;
+            // 
+            // grade
+            // 
+            grade.AllowUserToAddRows = false;
+            grade.AllowUserToDeleteRows = false;
+            grade.AllowUserToResizeRows = false;
+            grade.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            grade.BackgroundColor = Color.White;
+            grade.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            grade.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(246, 247, 249);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(91, 102, 117);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(246, 247, 249);
+            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(91, 102, 117);
+            grade.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            grade.ColumnHeadersHeight = 38;
+            grade.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            grade.Columns.AddRange(new DataGridViewColumn[] { grade_nome, grade_tipo, grade_unidade, grade_meta, grade_situacao });
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = SystemColors.Window;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10F);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(27, 36, 48);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(230, 244, 241);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(27, 36, 48);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            grade.DefaultCellStyle = dataGridViewCellStyle2;
+            grade.Dock = DockStyle.Fill;
+            grade.EnableHeadersVisualStyles = false;
+            grade.GridColor = Color.FromArgb(226, 230, 236);
+            grade.Location = new Point(32, 172);
+            grade.MultiSelect = false;
+            grade.Name = "grade";
+            grade.ReadOnly = true;
+            grade.RowHeadersVisible = false;
+            grade.RowHeadersWidth = 51;
+            grade.RowTemplate.Height = 38;
+            grade.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            grade.Size = new Size(936, 480);
+            grade.TabIndex = 0;
+            // 
+            // lblNota
+            // 
+            lblNota.Dock = DockStyle.Bottom;
+            lblNota.Font = new Font("Segoe UI", 9F);
+            lblNota.ForeColor = Color.FromArgb(91, 102, 117);
+            lblNota.Location = new Point(32, 652);
+            lblNota.Name = "lblNota";
+            lblNota.Size = new Size(936, 32);
+            lblNota.TabIndex = 1;
+            lblNota.Text = "Os hábitos inativos continuam existindo, mas deixam de ser oferecidos aos usuários";
+            lblNota.TextAlign = ContentAlignment.MiddleLeft;
+            // 
+            // pnlFerramentas
+            // 
+            pnlFerramentas.Controls.Add(btnEditar);
+            pnlFerramentas.Dock = DockStyle.Top;
+            pnlFerramentas.Location = new Point(32, 120);
+            pnlFerramentas.Name = "pnlFerramentas";
+            pnlFerramentas.Size = new Size(936, 52);
+            pnlFerramentas.TabIndex = 2;
+            // 
+            // btnEditar
+            // 
+            btnEditar.BackColor = Color.White;
+            btnEditar.Cursor = Cursors.Hand;
+            btnEditar.FlatAppearance.BorderColor = Color.FromArgb(213, 218, 225);
+            btnEditar.FlatStyle = FlatStyle.Flat;
+            btnEditar.ForeColor = Color.FromArgb(27, 36, 48);
+            btnEditar.Location = new Point(3, 2);
+            btnEditar.Name = "btnEditar";
+            btnEditar.Size = new Size(100, 40);
+            btnEditar.TabIndex = 0;
+            btnEditar.Text = "Editar";
+            btnEditar.UseVisualStyleBackColor = false;
+            // 
+            // pnlCabecalho
+            // 
+            pnlCabecalho.Controls.Add(lblTitulo);
+            pnlCabecalho.Controls.Add(lblSubtitulo);
+            pnlCabecalho.Controls.Add(btnNovo);
+            pnlCabecalho.Dock = DockStyle.Top;
+            pnlCabecalho.Location = new Point(32, 28);
+            pnlCabecalho.Name = "pnlCabecalho";
+            pnlCabecalho.Size = new Size(936, 92);
+            pnlCabecalho.TabIndex = 3;
+            // 
+            // lblTitulo
+            // 
+            lblTitulo.AutoSize = true;
+            lblTitulo.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            lblTitulo.ForeColor = Color.FromArgb(27, 36, 48);
+            lblTitulo.Location = new Point(0, 0);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(279, 48);
+            lblTitulo.TabIndex = 0;
+            lblTitulo.Text = "Hábitos padrão";
+            // 
+            // lblSubtitulo
+            // 
+            lblSubtitulo.AutoSize = true;
+            lblSubtitulo.ForeColor = Color.FromArgb(91, 102, 117);
+            lblSubtitulo.Location = new Point(0, 48);
+            lblSubtitulo.Name = "lblSubtitulo";
+            lblSubtitulo.Size = new Size(904, 28);
+            lblSubtitulo.TabIndex = 1;
+            lblSubtitulo.Text = "Hábitos pré-prontos que o usuário pode ativar. Eles só aparecem para ele quando ele escolhe ativá-los";
+            // 
+            // btnNovo
+            // 
+            btnNovo.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnNovo.BackColor = Color.FromArgb(15, 118, 110);
+            btnNovo.Cursor = Cursors.Hand;
+            btnNovo.FlatAppearance.BorderSize = 0;
+            btnNovo.FlatStyle = FlatStyle.Flat;
+            btnNovo.ForeColor = Color.White;
+            btnNovo.Location = new Point(774, 4);
+            btnNovo.Name = "btnNovo";
+            btnNovo.Size = new Size(162, 40);
+            btnNovo.TabIndex = 2;
+            btnNovo.Text = "Novo hábito padrão";
+            btnNovo.UseVisualStyleBackColor = false;
+            // 
+            // UcHabitosPadrao
+            // 
+            AutoScaleDimensions = new SizeF(144F, 144F);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            BackColor = Color.FromArgb(246, 247, 249);
+            Controls.Add(grade);
+            Controls.Add(lblNota);
+            Controls.Add(pnlFerramentas);
+            Controls.Add(pnlCabecalho);
+            Font = new Font("Segoe UI", 10F);
+            Name = "UcHabitosPadrao";
+            Padding = new Padding(32, 28, 32, 16);
+            Size = new Size(1000, 700);
+            ((System.ComponentModel.ISupportInitialize)grade).EndInit();
+            pnlFerramentas.ResumeLayout(false);
+            pnlCabecalho.ResumeLayout(false);
+            pnlCabecalho.PerformLayout();
+            ResumeLayout(false);
         }
 
         #endregion
