@@ -7,6 +7,7 @@ namespace LifeInDay.Data
     public class BancoContext : DbContext
     {
         public DbSet<LifeInDay.Models.User> ControleUsuarios { get; set; }
+        public DbSet<HabitoModelo> HabitosModelo { get; set; }
         protected override void OnConfiguring(DbContextOptionsBuilder options)
         {
             string conexao = "server=127.0.0.1;port=3306;database=vida_em_dia;user=root;";
