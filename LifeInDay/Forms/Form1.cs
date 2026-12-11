@@ -15,6 +15,7 @@ namespace LifeInDay
             icbUsuarios.Click += (s, e) => AbrirTela(new UcUsuarios());
             icbHistorico.Click += (s, e) => AbrirTela(new UcHistorico());
             icbHabitos.Click += (s, e) => AbrirTela(new UcHabitosPadrao());
+            icbCategorias.Click += (s, e) => AbrirTela(new UcCategoriasPadrao());
 
             btnSair.Click += (s, e) =>
             {
