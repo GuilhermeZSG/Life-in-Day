@@ -166,5 +166,15 @@ namespace TelasDesigner
 
             tlp.ResumeLayout(true);
         }
+
+        private void UcVisaoGeral_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

@@ -86,6 +86,7 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.White;
             label3.Location = new Point(58, 18);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
