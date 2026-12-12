@@ -56,11 +56,19 @@ namespace TelasDesigner
             pnlCartaoSuspensas = new Panel();
             lblTituloSuspensas = new Label();
             lblValorSuspensas = new Label();
-            lblErro = new Label();
             pnlCabecalho = new Panel();
             lblTitulo = new Label();
             lblSubtitulo = new Label();
             cboPeriodo = new ComboBox();
+            pnlDetalheTitulo = new Panel();
+            panel1 = new Panel();
+            panel2 = new Panel();
+            panel3 = new Panel();
+            panel4 = new Panel();
+            iconPictureBox1 = new FontAwesome.Sharp.IconPictureBox();
+            iconPictureBox2 = new FontAwesome.Sharp.IconPictureBox();
+            iconPictureBox3 = new FontAwesome.Sharp.IconPictureBox();
+            iconPictureBox4 = new FontAwesome.Sharp.IconPictureBox();
             tlpRankings.SuspendLayout();
             pnlCartaoHabitos.SuspendLayout();
             tlpHabitos.SuspendLayout();
@@ -72,21 +80,26 @@ namespace TelasDesigner
             pnlCartaoTotal.SuspendLayout();
             pnlCartaoSuspensas.SuspendLayout();
             pnlCabecalho.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)iconPictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)iconPictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)iconPictureBox3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)iconPictureBox4).BeginInit();
             SuspendLayout();
             // 
             // tlpRankings
             // 
+            tlpRankings.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            tlpRankings.BackColor = Color.Transparent;
             tlpRankings.ColumnCount = 2;
             tlpRankings.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
             tlpRankings.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
             tlpRankings.Controls.Add(pnlCartaoHabitos, 0, 0);
             tlpRankings.Controls.Add(pnlCartaoModulos, 1, 0);
-            tlpRankings.Dock = DockStyle.Fill;
-            tlpRankings.Location = new Point(32, 304);
+            tlpRankings.Location = new Point(22, 270);
             tlpRankings.Name = "tlpRankings";
             tlpRankings.RowCount = 1;
             tlpRankings.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tlpRankings.Size = new Size(936, 348);
+            tlpRankings.Size = new Size(956, 352);
             tlpRankings.TabIndex = 0;
             // 
             // pnlCartaoHabitos
@@ -100,7 +113,7 @@ namespace TelasDesigner
             pnlCartaoHabitos.Margin = new Padding(0, 0, 16, 0);
             pnlCartaoHabitos.Name = "pnlCartaoHabitos";
             pnlCartaoHabitos.Padding = new Padding(16);
-            pnlCartaoHabitos.Size = new Size(452, 348);
+            pnlCartaoHabitos.Size = new Size(462, 352);
             pnlCartaoHabitos.TabIndex = 0;
             // 
             // tlpHabitos
@@ -122,7 +135,7 @@ namespace TelasDesigner
             tlpHabitos.RowStyles.Add(new RowStyle());
             tlpHabitos.RowStyles.Add(new RowStyle());
             tlpHabitos.RowStyles.Add(new RowStyle());
-            tlpHabitos.Size = new Size(418, 87);
+            tlpHabitos.Size = new Size(428, 87);
             tlpHabitos.TabIndex = 0;
             // 
             // lblItemHabitos0
@@ -139,7 +152,7 @@ namespace TelasDesigner
             // 
             lblQtdHabitos0.AutoSize = true;
             lblQtdHabitos0.ForeColor = Color.FromArgb(91, 102, 117);
-            lblQtdHabitos0.Location = new Point(292, 0);
+            lblQtdHabitos0.Location = new Point(299, 0);
             lblQtdHabitos0.Margin = new Padding(0, 0, 0, 10);
             lblQtdHabitos0.Name = "lblQtdHabitos0";
             lblQtdHabitos0.Size = new Size(80, 19);
@@ -160,7 +173,7 @@ namespace TelasDesigner
             // 
             lblQtdHabitos1.AutoSize = true;
             lblQtdHabitos1.ForeColor = Color.FromArgb(91, 102, 117);
-            lblQtdHabitos1.Location = new Point(292, 29);
+            lblQtdHabitos1.Location = new Point(299, 29);
             lblQtdHabitos1.Margin = new Padding(0, 0, 0, 10);
             lblQtdHabitos1.Name = "lblQtdHabitos1";
             lblQtdHabitos1.Size = new Size(72, 19);
@@ -181,7 +194,7 @@ namespace TelasDesigner
             // 
             lblQtdHabitos2.AutoSize = true;
             lblQtdHabitos2.ForeColor = Color.FromArgb(91, 102, 117);
-            lblQtdHabitos2.Location = new Point(292, 58);
+            lblQtdHabitos2.Location = new Point(299, 58);
             lblQtdHabitos2.Margin = new Padding(0, 0, 0, 10);
             lblQtdHabitos2.Name = "lblQtdHabitos2";
             lblQtdHabitos2.Size = new Size(72, 19);
@@ -195,7 +208,7 @@ namespace TelasDesigner
             lblTituloHabitos.ForeColor = Color.FromArgb(27, 36, 48);
             lblTituloHabitos.Location = new Point(16, 16);
             lblTituloHabitos.Name = "lblTituloHabitos";
-            lblTituloHabitos.Size = new Size(418, 36);
+            lblTituloHabitos.Size = new Size(428, 36);
             lblTituloHabitos.TabIndex = 1;
             lblTituloHabitos.Text = "Hábitos mais usados";
             // 
@@ -206,11 +219,11 @@ namespace TelasDesigner
             pnlCartaoModulos.Controls.Add(tlpModulos);
             pnlCartaoModulos.Controls.Add(lblTituloModulos);
             pnlCartaoModulos.Dock = DockStyle.Fill;
-            pnlCartaoModulos.Location = new Point(468, 0);
+            pnlCartaoModulos.Location = new Point(478, 0);
             pnlCartaoModulos.Margin = new Padding(0);
             pnlCartaoModulos.Name = "pnlCartaoModulos";
             pnlCartaoModulos.Padding = new Padding(16);
-            pnlCartaoModulos.Size = new Size(468, 348);
+            pnlCartaoModulos.Size = new Size(478, 352);
             pnlCartaoModulos.TabIndex = 1;
             // 
             // tlpModulos
@@ -232,7 +245,7 @@ namespace TelasDesigner
             tlpModulos.RowStyles.Add(new RowStyle());
             tlpModulos.RowStyles.Add(new RowStyle());
             tlpModulos.RowStyles.Add(new RowStyle());
-            tlpModulos.Size = new Size(434, 87);
+            tlpModulos.Size = new Size(444, 87);
             tlpModulos.TabIndex = 0;
             // 
             // lblItemModulos0
@@ -249,7 +262,7 @@ namespace TelasDesigner
             // 
             lblQtdModulos0.AutoSize = true;
             lblQtdModulos0.ForeColor = Color.FromArgb(91, 102, 117);
-            lblQtdModulos0.Location = new Point(303, 0);
+            lblQtdModulos0.Location = new Point(310, 0);
             lblQtdModulos0.Margin = new Padding(0, 0, 0, 10);
             lblQtdModulos0.Name = "lblQtdModulos0";
             lblQtdModulos0.Size = new Size(80, 19);
@@ -270,7 +283,7 @@ namespace TelasDesigner
             // 
             lblQtdModulos1.AutoSize = true;
             lblQtdModulos1.ForeColor = Color.FromArgb(91, 102, 117);
-            lblQtdModulos1.Location = new Point(303, 29);
+            lblQtdModulos1.Location = new Point(310, 29);
             lblQtdModulos1.Margin = new Padding(0, 0, 0, 10);
             lblQtdModulos1.Name = "lblQtdModulos1";
             lblQtdModulos1.Size = new Size(72, 19);
@@ -291,7 +304,7 @@ namespace TelasDesigner
             // 
             lblQtdModulos2.AutoSize = true;
             lblQtdModulos2.ForeColor = Color.FromArgb(91, 102, 117);
-            lblQtdModulos2.Location = new Point(303, 58);
+            lblQtdModulos2.Location = new Point(310, 58);
             lblQtdModulos2.Margin = new Padding(0, 0, 0, 10);
             lblQtdModulos2.Name = "lblQtdModulos2";
             lblQtdModulos2.Size = new Size(72, 19);
@@ -305,7 +318,7 @@ namespace TelasDesigner
             lblTituloModulos.ForeColor = Color.FromArgb(27, 36, 48);
             lblTituloModulos.Location = new Point(16, 16);
             lblTituloModulos.Name = "lblTituloModulos";
-            lblTituloModulos.Size = new Size(434, 36);
+            lblTituloModulos.Size = new Size(444, 36);
             lblTituloModulos.TabIndex = 1;
             lblTituloModulos.Text = "Módulos mais ligados";
             // 
@@ -323,6 +336,8 @@ namespace TelasDesigner
             // 
             // tlpNumeros
             // 
+            tlpNumeros.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            tlpNumeros.BackColor = Color.Transparent;
             tlpNumeros.ColumnCount = 4;
             tlpNumeros.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
             tlpNumeros.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
@@ -332,33 +347,34 @@ namespace TelasDesigner
             tlpNumeros.Controls.Add(pnlCartaoNovos, 1, 0);
             tlpNumeros.Controls.Add(pnlCartaoTotal, 2, 0);
             tlpNumeros.Controls.Add(pnlCartaoSuspensas, 3, 0);
-            tlpNumeros.Dock = DockStyle.Top;
-            tlpNumeros.Location = new Point(32, 168);
+            tlpNumeros.Location = new Point(22, 120);
             tlpNumeros.Name = "tlpNumeros";
             tlpNumeros.RowCount = 1;
             tlpNumeros.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tlpNumeros.Size = new Size(936, 136);
+            tlpNumeros.Size = new Size(956, 130);
             tlpNumeros.TabIndex = 2;
             // 
             // pnlCartaoAtivos
             // 
             pnlCartaoAtivos.BackColor = Color.White;
-            pnlCartaoAtivos.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoAtivos.Controls.Add(iconPictureBox1);
+            pnlCartaoAtivos.Controls.Add(panel1);
             pnlCartaoAtivos.Controls.Add(lblTituloAtivos);
             pnlCartaoAtivos.Controls.Add(lblValorAtivos);
             pnlCartaoAtivos.Dock = DockStyle.Fill;
-            pnlCartaoAtivos.Location = new Point(0, 0);
-            pnlCartaoAtivos.Margin = new Padding(0, 0, 16, 16);
+            pnlCartaoAtivos.Location = new Point(8, 0);
+            pnlCartaoAtivos.Margin = new Padding(8, 0, 8, 0);
             pnlCartaoAtivos.Name = "pnlCartaoAtivos";
             pnlCartaoAtivos.Padding = new Padding(16);
-            pnlCartaoAtivos.Size = new Size(218, 120);
+            pnlCartaoAtivos.Size = new Size(223, 130);
             pnlCartaoAtivos.TabIndex = 0;
             // 
             // lblTituloAtivos
             // 
             lblTituloAtivos.AutoSize = true;
-            lblTituloAtivos.ForeColor = Color.FromArgb(91, 102, 117);
-            lblTituloAtivos.Location = new Point(16, 14);
+            lblTituloAtivos.BackColor = Color.Transparent;
+            lblTituloAtivos.ForeColor = Color.FromArgb(101, 65, 125);
+            lblTituloAtivos.Location = new Point(69, 20);
             lblTituloAtivos.Name = "lblTituloAtivos";
             lblTituloAtivos.Size = new Size(158, 19);
             lblTituloAtivos.TabIndex = 0;
@@ -367,33 +383,36 @@ namespace TelasDesigner
             // lblValorAtivos
             // 
             lblValorAtivos.AutoSize = true;
-            lblValorAtivos.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
-            lblValorAtivos.ForeColor = Color.FromArgb(27, 36, 48);
-            lblValorAtivos.Location = new Point(14, 44);
+            lblValorAtivos.BackColor = Color.Transparent;
+            lblValorAtivos.Font = new Font("Segoe UI", 26.25F, FontStyle.Bold);
+            lblValorAtivos.ForeColor = Color.FromArgb(86, 49, 107);
+            lblValorAtivos.Location = new Point(69, 40);
             lblValorAtivos.Name = "lblValorAtivos";
-            lblValorAtivos.Size = new Size(38, 45);
+            lblValorAtivos.Size = new Size(40, 47);
             lblValorAtivos.TabIndex = 1;
             lblValorAtivos.Text = "0";
             // 
             // pnlCartaoNovos
             // 
             pnlCartaoNovos.BackColor = Color.White;
-            pnlCartaoNovos.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoNovos.Controls.Add(iconPictureBox2);
+            pnlCartaoNovos.Controls.Add(panel2);
             pnlCartaoNovos.Controls.Add(lblTituloNovos);
             pnlCartaoNovos.Controls.Add(lblValorNovos);
             pnlCartaoNovos.Dock = DockStyle.Fill;
-            pnlCartaoNovos.Location = new Point(234, 0);
-            pnlCartaoNovos.Margin = new Padding(0, 0, 16, 16);
+            pnlCartaoNovos.Location = new Point(247, 0);
+            pnlCartaoNovos.Margin = new Padding(8, 0, 8, 0);
             pnlCartaoNovos.Name = "pnlCartaoNovos";
             pnlCartaoNovos.Padding = new Padding(16);
-            pnlCartaoNovos.Size = new Size(218, 120);
+            pnlCartaoNovos.Size = new Size(223, 130);
             pnlCartaoNovos.TabIndex = 1;
             // 
             // lblTituloNovos
             // 
             lblTituloNovos.AutoSize = true;
-            lblTituloNovos.ForeColor = Color.FromArgb(91, 102, 117);
-            lblTituloNovos.Location = new Point(16, 14);
+            lblTituloNovos.BackColor = Color.Transparent;
+            lblTituloNovos.ForeColor = Color.FromArgb(101, 65, 125);
+            lblTituloNovos.Location = new Point(69, 20);
             lblTituloNovos.Name = "lblTituloNovos";
             lblTituloNovos.Size = new Size(166, 19);
             lblTituloNovos.TabIndex = 0;
@@ -402,33 +421,36 @@ namespace TelasDesigner
             // lblValorNovos
             // 
             lblValorNovos.AutoSize = true;
-            lblValorNovos.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
-            lblValorNovos.ForeColor = Color.FromArgb(27, 36, 48);
-            lblValorNovos.Location = new Point(14, 44);
+            lblValorNovos.BackColor = Color.Transparent;
+            lblValorNovos.Font = new Font("Segoe UI", 26.25F, FontStyle.Bold);
+            lblValorNovos.ForeColor = Color.FromArgb(86, 49, 107);
+            lblValorNovos.Location = new Point(69, 40);
             lblValorNovos.Name = "lblValorNovos";
-            lblValorNovos.Size = new Size(38, 45);
+            lblValorNovos.Size = new Size(40, 47);
             lblValorNovos.TabIndex = 1;
             lblValorNovos.Text = "0";
             // 
             // pnlCartaoTotal
             // 
             pnlCartaoTotal.BackColor = Color.White;
-            pnlCartaoTotal.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoTotal.Controls.Add(iconPictureBox3);
+            pnlCartaoTotal.Controls.Add(panel3);
             pnlCartaoTotal.Controls.Add(lblTituloTotal);
             pnlCartaoTotal.Controls.Add(lblValorTotal);
             pnlCartaoTotal.Dock = DockStyle.Fill;
-            pnlCartaoTotal.Location = new Point(468, 0);
-            pnlCartaoTotal.Margin = new Padding(0, 0, 16, 16);
+            pnlCartaoTotal.Location = new Point(486, 0);
+            pnlCartaoTotal.Margin = new Padding(8, 0, 8, 0);
             pnlCartaoTotal.Name = "pnlCartaoTotal";
             pnlCartaoTotal.Padding = new Padding(16);
-            pnlCartaoTotal.Size = new Size(218, 120);
+            pnlCartaoTotal.Size = new Size(223, 130);
             pnlCartaoTotal.TabIndex = 2;
             // 
             // lblTituloTotal
             // 
             lblTituloTotal.AutoSize = true;
-            lblTituloTotal.ForeColor = Color.FromArgb(91, 102, 117);
-            lblTituloTotal.Location = new Point(16, 14);
+            lblTituloTotal.BackColor = Color.Transparent;
+            lblTituloTotal.ForeColor = Color.FromArgb(101, 65, 125);
+            lblTituloTotal.Location = new Point(69, 20);
             lblTituloTotal.Name = "lblTituloTotal";
             lblTituloTotal.Size = new Size(112, 19);
             lblTituloTotal.TabIndex = 0;
@@ -437,33 +459,36 @@ namespace TelasDesigner
             // lblValorTotal
             // 
             lblValorTotal.AutoSize = true;
-            lblValorTotal.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
-            lblValorTotal.ForeColor = Color.FromArgb(27, 36, 48);
-            lblValorTotal.Location = new Point(14, 44);
+            lblValorTotal.BackColor = Color.Transparent;
+            lblValorTotal.Font = new Font("Segoe UI", 26.25F, FontStyle.Bold);
+            lblValorTotal.ForeColor = Color.FromArgb(86, 49, 107);
+            lblValorTotal.Location = new Point(69, 40);
             lblValorTotal.Name = "lblValorTotal";
-            lblValorTotal.Size = new Size(38, 45);
+            lblValorTotal.Size = new Size(40, 47);
             lblValorTotal.TabIndex = 1;
             lblValorTotal.Text = "0";
             // 
             // pnlCartaoSuspensas
             // 
             pnlCartaoSuspensas.BackColor = Color.White;
-            pnlCartaoSuspensas.BorderStyle = BorderStyle.FixedSingle;
+            pnlCartaoSuspensas.Controls.Add(iconPictureBox4);
+            pnlCartaoSuspensas.Controls.Add(panel4);
             pnlCartaoSuspensas.Controls.Add(lblTituloSuspensas);
             pnlCartaoSuspensas.Controls.Add(lblValorSuspensas);
             pnlCartaoSuspensas.Dock = DockStyle.Fill;
-            pnlCartaoSuspensas.Location = new Point(702, 0);
-            pnlCartaoSuspensas.Margin = new Padding(0, 0, 0, 16);
+            pnlCartaoSuspensas.Location = new Point(725, 0);
+            pnlCartaoSuspensas.Margin = new Padding(8, 0, 8, 0);
             pnlCartaoSuspensas.Name = "pnlCartaoSuspensas";
             pnlCartaoSuspensas.Padding = new Padding(16);
-            pnlCartaoSuspensas.Size = new Size(234, 120);
+            pnlCartaoSuspensas.Size = new Size(223, 130);
             pnlCartaoSuspensas.TabIndex = 3;
             // 
             // lblTituloSuspensas
             // 
             lblTituloSuspensas.AutoSize = true;
-            lblTituloSuspensas.ForeColor = Color.FromArgb(91, 102, 117);
-            lblTituloSuspensas.Location = new Point(16, 14);
+            lblTituloSuspensas.BackColor = Color.Transparent;
+            lblTituloSuspensas.ForeColor = Color.FromArgb(101, 65, 125);
+            lblTituloSuspensas.Location = new Point(69, 20);
             lblTituloSuspensas.Name = "lblTituloSuspensas";
             lblTituloSuspensas.Size = new Size(118, 19);
             lblTituloSuspensas.TabIndex = 0;
@@ -472,77 +497,174 @@ namespace TelasDesigner
             // lblValorSuspensas
             // 
             lblValorSuspensas.AutoSize = true;
-            lblValorSuspensas.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
-            lblValorSuspensas.ForeColor = Color.FromArgb(27, 36, 48);
-            lblValorSuspensas.Location = new Point(14, 44);
+            lblValorSuspensas.BackColor = Color.Transparent;
+            lblValorSuspensas.Font = new Font("Segoe UI", 26.25F, FontStyle.Bold);
+            lblValorSuspensas.ForeColor = Color.FromArgb(86, 49, 107);
+            lblValorSuspensas.Location = new Point(69, 40);
             lblValorSuspensas.Name = "lblValorSuspensas";
-            lblValorSuspensas.Size = new Size(38, 45);
+            lblValorSuspensas.Size = new Size(40, 47);
             lblValorSuspensas.TabIndex = 1;
             lblValorSuspensas.Text = "0";
             // 
-            // lblErro
-            // 
-            lblErro.Dock = DockStyle.Top;
-            lblErro.ForeColor = Color.FromArgb(180, 35, 24);
-            lblErro.Location = new Point(32, 120);
-            lblErro.Name = "lblErro";
-            lblErro.Size = new Size(936, 48);
-            lblErro.TabIndex = 3;
-            lblErro.Visible = false;
-            // 
             // pnlCabecalho
             // 
+            pnlCabecalho.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            pnlCabecalho.Controls.Add(pnlDetalheTitulo);
             pnlCabecalho.Controls.Add(lblTitulo);
             pnlCabecalho.Controls.Add(lblSubtitulo);
             pnlCabecalho.Controls.Add(cboPeriodo);
-            pnlCabecalho.Dock = DockStyle.Top;
-            pnlCabecalho.Location = new Point(32, 28);
+            pnlCabecalho.Location = new Point(30, 20);
             pnlCabecalho.Name = "pnlCabecalho";
-            pnlCabecalho.Size = new Size(936, 92);
+            pnlCabecalho.Size = new Size(940, 85);
             pnlCabecalho.TabIndex = 4;
             // 
             // lblTitulo
             // 
             lblTitulo.AutoSize = true;
-            lblTitulo.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            lblTitulo.ForeColor = Color.FromArgb(27, 36, 48);
+            lblTitulo.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTitulo.ForeColor = Color.FromArgb(86, 49, 107);
             lblTitulo.Location = new Point(0, 0);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(141, 32);
+            lblTitulo.Size = new Size(186, 45);
             lblTitulo.TabIndex = 0;
             lblTitulo.Text = "Visão geral";
             // 
             // lblSubtitulo
             // 
             lblSubtitulo.AutoSize = true;
-            lblSubtitulo.ForeColor = Color.FromArgb(91, 102, 117);
-            lblSubtitulo.Location = new Point(0, 48);
+            lblSubtitulo.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblSubtitulo.ForeColor = Color.FromArgb(120, 101, 130);
+            lblSubtitulo.Location = new Point(3, 43);
             lblSubtitulo.Name = "lblSubtitulo";
-            lblSubtitulo.Size = new Size(229, 19);
+            lblSubtitulo.Size = new Size(247, 20);
             lblSubtitulo.TabIndex = 1;
             lblSubtitulo.Text = "Uso do app em números agregados";
             // 
             // cboPeriodo
             // 
             cboPeriodo.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            cboPeriodo.BackColor = Color.White;
             cboPeriodo.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboPeriodo.FlatStyle = FlatStyle.Flat;
+            cboPeriodo.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            cboPeriodo.ForeColor = Color.FromArgb(86, 49, 107);
             cboPeriodo.FormattingEnabled = true;
             cboPeriodo.Items.AddRange(new object[] { "Últimos 7 dias", "Últimos 30 dias", "Últimos 90 dias" });
-            cboPeriodo.Location = new Point(766, 4);
+            cboPeriodo.Location = new Point(750, 12);
             cboPeriodo.Name = "cboPeriodo";
-            cboPeriodo.Size = new Size(170, 25);
+            cboPeriodo.Size = new Size(190, 28);
             cboPeriodo.TabIndex = 2;
+            // 
+            // pnlDetalheTitulo
+            // 
+            pnlDetalheTitulo.BackColor = Color.FromArgb(149, 101, 181);
+            pnlDetalheTitulo.Location = new Point(3, 71);
+            pnlDetalheTitulo.Name = "pnlDetalheTitulo";
+            pnlDetalheTitulo.Size = new Size(65, 4);
+            pnlDetalheTitulo.TabIndex = 3;
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.FromArgb(149, 101, 181);
+            panel1.Location = new Point(0, 0);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(223, 4);
+            panel1.TabIndex = 2;
+            panel1.Paint += panel1_Paint;
+            // 
+            // panel2
+            // 
+            panel2.BackColor = Color.FromArgb(149, 101, 181);
+            panel2.Location = new Point(0, 0);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(223, 4);
+            panel2.TabIndex = 3;
+            // 
+            // panel3
+            // 
+            panel3.BackColor = Color.FromArgb(149, 101, 181);
+            panel3.Location = new Point(0, 0);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(223, 4);
+            panel3.TabIndex = 3;
+            // 
+            // panel4
+            // 
+            panel4.BackColor = Color.FromArgb(149, 101, 181);
+            panel4.Location = new Point(0, 0);
+            panel4.Name = "panel4";
+            panel4.Size = new Size(223, 4);
+            panel4.TabIndex = 3;
+            // 
+            // iconPictureBox1
+            // 
+            iconPictureBox1.BackColor = Color.FromArgb(243, 229, 252);
+            iconPictureBox1.ForeColor = Color.FromArgb(149, 101, 181);
+            iconPictureBox1.IconChar = FontAwesome.Sharp.IconChar.UserCheck;
+            iconPictureBox1.IconColor = Color.FromArgb(149, 101, 181);
+            iconPictureBox1.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            iconPictureBox1.IconSize = 45;
+            iconPictureBox1.Location = new Point(14, 20);
+            iconPictureBox1.Name = "iconPictureBox1";
+            iconPictureBox1.Size = new Size(45, 45);
+            iconPictureBox1.SizeMode = PictureBoxSizeMode.CenterImage;
+            iconPictureBox1.TabIndex = 3;
+            iconPictureBox1.TabStop = false;
+            // 
+            // iconPictureBox2
+            // 
+            iconPictureBox2.BackColor = Color.FromArgb(243, 229, 252);
+            iconPictureBox2.ForeColor = Color.FromArgb(149, 101, 181);
+            iconPictureBox2.IconChar = FontAwesome.Sharp.IconChar.UserPlus;
+            iconPictureBox2.IconColor = Color.FromArgb(149, 101, 181);
+            iconPictureBox2.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            iconPictureBox2.IconSize = 45;
+            iconPictureBox2.Location = new Point(14, 20);
+            iconPictureBox2.Name = "iconPictureBox2";
+            iconPictureBox2.Size = new Size(45, 45);
+            iconPictureBox2.SizeMode = PictureBoxSizeMode.CenterImage;
+            iconPictureBox2.TabIndex = 4;
+            iconPictureBox2.TabStop = false;
+            // 
+            // iconPictureBox3
+            // 
+            iconPictureBox3.BackColor = Color.FromArgb(243, 229, 252);
+            iconPictureBox3.ForeColor = Color.FromArgb(149, 101, 181);
+            iconPictureBox3.IconChar = FontAwesome.Sharp.IconChar.Users;
+            iconPictureBox3.IconColor = Color.FromArgb(149, 101, 181);
+            iconPictureBox3.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            iconPictureBox3.IconSize = 45;
+            iconPictureBox3.Location = new Point(14, 20);
+            iconPictureBox3.Name = "iconPictureBox3";
+            iconPictureBox3.Size = new Size(45, 45);
+            iconPictureBox3.SizeMode = PictureBoxSizeMode.CenterImage;
+            iconPictureBox3.TabIndex = 5;
+            iconPictureBox3.TabStop = false;
+            // 
+            // iconPictureBox4
+            // 
+            iconPictureBox4.BackColor = Color.FromArgb(243, 229, 252);
+            iconPictureBox4.ForeColor = Color.FromArgb(149, 101, 181);
+            iconPictureBox4.IconChar = FontAwesome.Sharp.IconChar.UserSlash;
+            iconPictureBox4.IconColor = Color.FromArgb(149, 101, 181);
+            iconPictureBox4.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            iconPictureBox4.IconSize = 45;
+            iconPictureBox4.Location = new Point(14, 20);
+            iconPictureBox4.Name = "iconPictureBox4";
+            iconPictureBox4.Size = new Size(45, 45);
+            iconPictureBox4.SizeMode = PictureBoxSizeMode.CenterImage;
+            iconPictureBox4.TabIndex = 6;
+            iconPictureBox4.TabStop = false;
             // 
             // UcVisaoGeral
             // 
             AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
-            BackColor = Color.FromArgb(246, 247, 249);
+            BackColor = Color.FromArgb(249, 247, 252);
             Controls.Add(tlpRankings);
             Controls.Add(lblNota);
-            Controls.Add(tlpNumeros);
-            Controls.Add(lblErro);
             Controls.Add(pnlCabecalho);
+            Controls.Add(tlpNumeros);
             Font = new Font("Segoe UI", 10F);
             Name = "UcVisaoGeral";
             Padding = new Padding(32, 28, 32, 16);
@@ -567,6 +689,10 @@ namespace TelasDesigner
             pnlCartaoSuspensas.PerformLayout();
             pnlCabecalho.ResumeLayout(false);
             pnlCabecalho.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)iconPictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)iconPictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)iconPictureBox3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)iconPictureBox4).EndInit();
             ResumeLayout(false);
         }
 
@@ -605,10 +731,18 @@ namespace TelasDesigner
         private System.Windows.Forms.Panel pnlCartaoSuspensas;
         private System.Windows.Forms.Label lblTituloSuspensas;
         private System.Windows.Forms.Label lblValorSuspensas;
-        private System.Windows.Forms.Label lblErro;
         private System.Windows.Forms.Panel pnlCabecalho;
         private System.Windows.Forms.Label lblTitulo;
         private System.Windows.Forms.Label lblSubtitulo;
         private System.Windows.Forms.ComboBox cboPeriodo;
+        private Panel pnlDetalheTitulo;
+        private Panel panel1;
+        private FontAwesome.Sharp.IconPictureBox iconPictureBox1;
+        private FontAwesome.Sharp.IconPictureBox iconPictureBox2;
+        private Panel panel2;
+        private FontAwesome.Sharp.IconPictureBox iconPictureBox3;
+        private Panel panel3;
+        private FontAwesome.Sharp.IconPictureBox iconPictureBox4;
+        private Panel panel4;
     }
 }
